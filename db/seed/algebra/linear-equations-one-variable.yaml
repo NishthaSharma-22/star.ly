@@ -1,18 +1,1009 @@
-slug: linear-equations-one-variable
+slug: linear-equations-in-one-variable
 name: Linear equations in one variable
-position: 10
+position: 1
 problems:
-  - key: alg-linear-001
+  # ---------------------------------------------------------------- EASY
+  - key: linear-eq-one-var-e01
     type: multiple_choice
     difficulty: easy
     prompt: |-
-      If $2x + 3 = 11$, what is the value of $x$?
+      What value of $p$ satisfies the equation $6p + 150 = 240$?
     choices:
-      - body: '$3$'
-      - body: '$4$'
+      - body: '$15$'
         correct: true
+      - body: '$65$'
+      - body: '$90$'
+      - body: '$240$'
+    solution: |-
+      Subtract 150 from both sides: $6p = 90$.
+
+      Divide both sides by 6: $p = 15$.
+
+  - key: linear-eq-one-var-e02
+    type: student_response
+    difficulty: easy
+    prompt: |-
+      The perimeter of an isosceles triangle is 95 inches. Each of the two congruent sides of the triangle has a length of 26 inches. What is the length, in inches, of the third side?
+    answers:
+      - "43"
+    solution: |-
+      The perimeter is the sum of the three sides: $26 + 26 + s = 95$.
+
+      So $52 + s = 95$, and $s = 43$.
+
+  - key: linear-eq-one-var-e03
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      $$\frac{3x}{4} = 21$$
+
+      In the equation above, what is the value of $x$?
+    choices:
       - body: '$7$'
+      - body: '$25$'
+      - body: '$28$'
+        correct: true
+      - body: '$63$'
+    solution: |-
+      Multiply both sides by 4: $3x = 84$.
+
+      Divide both sides by 3: $x = 28$.
+
+  - key: linear-eq-one-var-e04
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      Which of the following is equivalent to $6x + 9 = 21$?
+    choices:
+      - body: '$3x + 9 = 21$'
+      - body: '$2x + 3 = 7$'
+        correct: true
+      - body: '$2x + 9 = 7$'
+      - body: '$x + 3 = 7$'
+    solution: |-
+      Divide every term on both sides by 3: $2x + 3 = 7$.
+
+      The other choices divide only some of the terms, so they change the solution.
+
+  - key: linear-eq-one-var-e05
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      One pound of apples costs \$3. At this rate, how many dollars will $p$ pounds of apples cost?
+    choices:
+      - body: '$3 + p$'
+      - body: '$\frac{p}{3}$'
+      - body: '$3p$'
+        correct: true
+      - body: '$\frac{3}{p}$'
+    solution: |-
+      Cost = price per pound × number of pounds, so the cost is $3 \cdot p = 3p$ dollars.
+
+  - key: linear-eq-one-var-e06
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      A teacher bought a total of 42 markers that were either black or red. She bought 27 black markers. How many red markers did she buy?
+    choices:
+      - body: '$15$'
+        correct: true
+      - body: '$27$'
+      - body: '$42$'
+      - body: '$69$'
+    solution: |-
+      Let $r$ be the number of red markers: $27 + r = 42$.
+
+      So $r = 42 - 27 = 15$.
+
+  - key: linear-eq-one-var-e07
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      $$7x = 84$$
+
+      What value of $x$ is the solution to the given equation?
+    choices:
+      - body: '$77$'
+      - body: '$12$'
+        correct: true
+      - body: '$91$'
+      - body: '$588$'
+    solution: |-
+      Divide both sides by 7: $x = 12$.
+
+  - key: linear-eq-one-var-e08
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      $$17 = 4x + 5$$
+
+      How many solutions exist to the equation shown above?
+    choices:
+      - body: None
+      - body: Exactly 1
+        correct: true
+      - body: Exactly 3
+      - body: Infinitely many
+    solution: |-
+      Subtract 5 from both sides: $12 = 4x$, so $x = 3$.
+
+      A linear equation like this one, where the variable does not cancel, has exactly one solution.
+
+  - key: linear-eq-one-var-e09
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      Maya has $n$ stickers. Lena has 4 fewer than three times the number of stickers that Maya has. In terms of $n$, how many stickers does Lena have?
+    choices:
+      - body: '$3n + 4$'
+      - body: '$3(n - 4)$'
+      - body: '$3n - 4$'
+        correct: true
+      - body: '$4n - 3$'
+    solution: |-
+      Three times Maya's stickers is $3n$. Lena has 4 fewer than that, so she has $3n - 4$.
+
+      Note that $3(n - 4)$ would mean three times *4 fewer than Maya has*, which is different.
+
+  - key: linear-eq-one-var-e10
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      A gym charges its members a one-time enrollment fee of \$45 and a membership fee of \$22 per month. If there are no charges other than the enrollment fee and the membership fee, after how many months will a member have been charged a total of \$177 at the gym?
+    choices:
+      - body: '$4$'
+      - body: '$6$'
+        correct: true
+      - body: '$8$'
+      - body: '$10$'
+    solution: |-
+      Let $m$ be the number of months: $45 + 22m = 177$.
+
+      Subtract 45: $22m = 132$. Divide by 22: $m = 6$.
+
+  - key: linear-eq-one-var-e11
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      For what value of $w$ does $w - 6 = 2(w + 4)$?
+    choices:
+      - body: '$-2$'
+      - body: '$2$'
+      - body: '$14$'
+      - body: '$-14$'
+        correct: true
+    solution: |-
+      Distribute: $w - 6 = 2w + 8$.
+
+      Subtract $w$ and subtract 8 from both sides: $-14 = w$.
+
+  - key: linear-eq-one-var-e12
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      If $\frac{3n}{4} = 12$, what is the value of $3n + 2$?
+    choices:
+      - body: '$16$'
+      - body: '$46$'
+      - body: '$48$'
+      - body: '$50$'
+        correct: true
+    solution: |-
+      Multiply both sides by 4: $3n = 48$.
+
+      So $3n + 2 = 48 + 2 = 50$. You don't need to find $n$ itself.
+
+  - key: linear-eq-one-var-e13
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      If $\frac{1}{2}x - \frac{1}{5}x = 3$, what is the value of $x$?
+    choices:
+      - body: '$10$'
+        correct: true
+      - body: '$\frac{3}{10}$'
+      - body: '$\frac{9}{10}$'
+      - body: '$30$'
+    solution: |-
+      Combine the like terms: $\frac{1}{2} - \frac{1}{5} = \frac{5}{10} - \frac{2}{10} = \frac{3}{10}$.
+
+      So $\frac{3}{10}x = 3$. Multiply both sides by $\frac{10}{3}$: $x = 10$.
+
+  - key: linear-eq-one-var-e14
+    type: student_response
+    difficulty: easy
+    prompt: |-
+      If $3 + x = 40$, what is the value of $24 + 8x$?
+    answers:
+      - "320"
+    solution: |-
+      Notice that $24 + 8x = 8(3 + x)$.
+
+      Since $3 + x = 40$, the value is $8 \cdot 40 = 320$.
+
+  - key: linear-eq-one-var-e15
+    type: student_response
+    difficulty: easy
+    prompt: |-
+      If $4x + 3 = 11$, what is the value of $12x + 9$?
+    answers:
+      - "33"
+    solution: |-
+      Notice that $12x + 9 = 3(4x + 3)$.
+
+      Since $4x + 3 = 11$, the value is $3 \cdot 11 = 33$.
+
+  - key: linear-eq-one-var-e16
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      A librarian has 61 books to distribute to a group of children. If he gives each child 4 books, he will have 5 books left over. How many children are in the group?
+    choices:
+      - body: '$14$'
+        correct: true
+      - body: '$15$'
+      - body: '$16$'
+      - body: '$56$'
+    solution: |-
+      Let $c$ be the number of children: $4c + 5 = 61$.
+
+      Subtract 5: $4c = 56$. Divide by 4: $c = 14$.
+
+  - key: linear-eq-one-var-e17
+    type: student_response
+    difficulty: easy
+    prompt: |-
+      $$9x + k = 9x - 7$$
+
+      In the given equation, $k$ is a constant. If the equation has infinitely many solutions, what is the value of $k$?
+    answers:
+      - "-7"
+    solution: |-
+      Both sides already have the same $x$-term, $9x$. The equation is true for every $x$ only when the constant terms are equal.
+
+      So $k = -7$.
+
+  - key: linear-eq-one-var-e18
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      If $4x = 28$, what is the value of $12x$?
+    choices:
+      - body: '$7$'
+      - body: '$28$'
+      - body: '$84$'
+        correct: true
+      - body: '$112$'
+    solution: |-
+      $12x = 3(4x) = 3 \cdot 28 = 84$.
+
+      (Or find $x = 7$ first, then $12 \cdot 7 = 84$.)
+
+  - key: linear-eq-one-var-e19
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      What is the solution to the equation $5x + 4 = 29$?
+    choices:
+      - body: '$5$'
+        correct: true
+      - body: '$5.8$'
+      - body: '$6.6$'
+      - body: '$25$'
+    solution: |-
+      Subtract 4 from both sides: $5x = 25$.
+
+      Divide both sides by 5: $x = 5$.
+
+  - key: linear-eq-one-var-e20
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      If $4x - 28 = 36$, what is the value of $x - 7$?
+    choices:
+      - body: '$7$'
+      - body: '$9$'
+        correct: true
+      - body: '$16$'
+      - body: '$36$'
+    solution: |-
+      Factor the left side: $4x - 28 = 4(x - 7)$.
+
+      So $4(x - 7) = 36$, and $x - 7 = 9$. (The value of $x$ itself is 16.)
+
+  - key: linear-eq-one-var-e21
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      $$2x + 4(x + 3) = 66$$
+
+      What value of $x$ is the solution to the given equation?
+    choices:
+      - body: '$11$'
+      - body: '$9$'
+        correct: true
+      - body: '$54$'
+      - body: '$78$'
+    solution: |-
+      Distribute: $2x + 4x + 12 = 66$.
+
+      Combine like terms: $6x + 12 = 66$, so $6x = 54$ and $x = 9$.
+
+  - key: linear-eq-one-var-e22
+    type: student_response
+    difficulty: easy
+    prompt: |-
+      $$12x = 135 - 3x$$
+
+      What value of $x$ is the solution to the given equation?
+    answers:
+      - "9"
+    solution: |-
+      Add $3x$ to both sides: $15x = 135$.
+
+      Divide both sides by 15: $x = 9$.
+
+  - key: linear-eq-one-var-e23
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      If $5x = 40$, what is the value of $5x - 14$?
+    choices:
+      - body: '$26$'
+        correct: true
+      - body: '$40$'
+      - body: '$54$'
       - body: '$8$'
     solution: |-
-      Subtract 3 from both sides to get $2x = 8$,
-      then divide by 2 to get $x = 4$.
+      You are told $5x = 40$, so substitute: $5x - 14 = 40 - 14 = 26$.
+
+  - key: linear-eq-one-var-e24
+    type: student_response
+    difficulty: easy
+    prompt: |-
+      $$x + 63 = 120$$
+
+      What value of $x$ is the solution to the given equation?
+    answers:
+      - "57"
+    solution: |-
+      Subtract 63 from both sides: $x = 120 - 63 = 57$.
+
+  - key: linear-eq-one-var-e25
+    type: student_response
+    difficulty: easy
+    prompt: |-
+      If $5 + x = 12$, what is the value of $15 + 3x$?
+    answers:
+      - "36"
+    solution: |-
+      Notice that $15 + 3x = 3(5 + x)$.
+
+      Since $5 + x = 12$, the value is $3 \cdot 12 = 36$.
+
+  - key: linear-eq-one-var-e26
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      5 less than 6 times a number $x$ is equal to 79. Which equation represents this situation?
+    choices:
+      - body: '$(5)(6)x = 79$'
+      - body: '$6x = 79 - 5$'
+      - body: '$5x - 6 = 79$'
+      - body: '$6x - 5 = 79$'
+        correct: true
+    solution: |-
+      "6 times a number $x$" is $6x$. "5 less than" that is $6x - 5$. Setting it equal to 79 gives $6x - 5 = 79$.
+
+  - key: linear-eq-one-var-e27
+    type: student_response
+    difficulty: easy
+    prompt: |-
+      Dev bought 8 planters that were each the same price. He used a coupon for \$52 off the entire purchase. The cost for the entire purchase after using the coupon was \$68. What was the original price, in dollars, for 1 planter?
+    answers:
+      - "15"
+    solution: |-
+      Let $p$ be the original price of one planter: $8p - 52 = 68$.
+
+      Add 52: $8p = 120$. Divide by 8: $p = 15$.
+
+  - key: linear-eq-one-var-e28
+    type: student_response
+    difficulty: easy
+    prompt: |-
+      If $\frac{x}{6} = 4$, what is the value of $\frac{6}{x}$?
+    answers:
+      - "1/4"
+      - "0.25"
+    solution: |-
+      Multiply both sides by 6: $x = 24$.
+
+      Then $\frac{6}{x} = \frac{6}{24} = \frac{1}{4}$.
+
+  - key: linear-eq-one-var-e29
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      What value of $x$ is the solution to the equation $15x + 20 = 25x$?
+    choices:
+      - body: '$-2$'
+      - body: '$\frac{1}{2}$'
+      - body: '$2$'
+        correct: true
+      - body: '$4$'
+    solution: |-
+      Subtract $15x$ from both sides: $20 = 10x$.
+
+      Divide by 10: $x = 2$.
+
+  - key: linear-eq-one-var-e30
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      If $4x - 9 = 11$, what is the value of $4x + 9$?
+    choices:
+      - body: '$5$'
+      - body: '$11$'
+      - body: '$20$'
+      - body: '$29$'
+        correct: true
+    solution: |-
+      Add 9 to both sides of the given equation: $4x = 20$.
+
+      Then $4x + 9 = 20 + 9 = 29$.
+
+  # -------------------------------------------------------------- MEDIUM
+  - key: linear-eq-one-var-m01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      $$3(2x - 5) - 7 = 4(x - 2) + 5$$
+
+      If $x$ is the solution to the equation above, what is the value of $x - 2$?
+    choices:
+      - body: '$\frac{19}{2}$'
+      - body: '$\frac{11}{2}$'
+      - body: '$\frac{15}{2}$'
+        correct: true
+      - body: '$-\frac{15}{2}$'
+    solution: |-
+      Distribute: $6x - 15 - 7 = 4x - 8 + 5$, so $6x - 22 = 4x - 3$.
+
+      Subtract $4x$ and add 22: $2x = 19$, so $x = \frac{19}{2}$.
+
+      Then $x - 2 = \frac{19}{2} - \frac{4}{2} = \frac{15}{2}$.
+
+  - key: linear-eq-one-var-m02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      A puppy weighed 4 pounds when it was adopted. The equation $3w + 4 = 22$ can be used to find how many weeks, $w$, it took the puppy to reach a weight of 22 pounds. Which of the following is the best interpretation of the number 3 in this context?
+    choices:
+      - body: The average number of pounds the puppy gained per week
+        correct: true
+      - body: The number of weeks it took the puppy to triple its weight
+      - body: The weight, in pounds, of the puppy when it was 1 week old
+      - body: The average number of weeks it takes similar puppies to reach 22 pounds
+    solution: |-
+      The term $3w$ is the weight the puppy gained over $w$ weeks. Since $w$ counts weeks, multiplying it by 3 means the puppy gained 3 pounds for every week, on average.
+
+      (Solving gives $w = 6$ weeks.)
+
+  - key: linear-eq-one-var-m03
+    type: student_response
+    difficulty: medium
+    prompt: |-
+      $$6x + 27 = a(2x + 9)$$
+
+      In the given equation, $a$ is a constant. If the equation has infinitely many solutions, what is the value of $a$?
+    answers:
+      - "3"
+    solution: |-
+      Distribute on the right: $a(2x + 9) = 2ax + 9a$.
+
+      For the equation to be true for every $x$, the coefficients and the constants must match: $2a = 6$ and $9a = 27$. Both give $a = 3$.
+
+  - key: linear-eq-one-var-m04
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      $$(b - 5)x = 9$$
+
+      In the given equation, $b$ is a constant. If the equation has no solution, what is the value of $b$?
+    choices:
+      - body: '$3$'
+      - body: '$5$'
+        correct: true
+      - body: '$9$'
+      - body: '$14$'
+    solution: |-
+      If $b - 5 \neq 0$, you can divide by it and get exactly one solution, $x = \frac{9}{b - 5}$.
+
+      If $b = 5$, the equation becomes $0 \cdot x = 9$, which is never true. So $b = 5$ gives no solution.
+
+  - key: linear-eq-one-var-m05
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      $$a(4 - x) - b = -3 - 3x$$
+
+      In the equation above, $a$ and $b$ are constants. If the equation has infinitely many solutions, what are the values of $a$ and $b$?
+    choices:
+      - body: '$a = 3$ and $b = 9$'
+      - body: '$a = 3$ and $b = 15$'
+        correct: true
+      - body: '$a = -3$ and $b = -9$'
+      - body: '$a = -3$ and $b = -15$'
+    solution: |-
+      Distribute: $4a - ax - b = -3 - 3x$.
+
+      Match the $x$-coefficients: $-a = -3$, so $a = 3$.
+
+      Match the constants: $4a - b = -3$, so $12 - b = -3$ and $b = 15$.
+
+  - key: linear-eq-one-var-m06
+    type: student_response
+    difficulty: medium
+    prompt: |-
+      An agricultural scientist studying the growth of corn plants recorded the height of a corn plant at the beginning of a study and the height of the plant each day for the next 14 days. The scientist found that the height of the plant increased by an average of 1.50 centimeters per day for the 14 days. If the height of the plant on the last day of the study was 42.5 centimeters, what was the height, in centimeters, of the corn plant at the beginning of the study?
+    answers:
+      - "21.5"
+    solution: |-
+      Let $h$ be the starting height: $h + 14(1.5) = 42.5$.
+
+      So $h + 21 = 42.5$ and $h = 21.5$.
+
+  - key: linear-eq-one-var-m07
+    type: student_response
+    difficulty: medium
+    prompt: |-
+      $$4(p + 1) + 6(p - 2) = 3p$$
+
+      What value of $p$ is the solution of the equation above? (Enter a non-terminating decimal as a fraction.)
+    answers:
+      - "8/7"
+    solution: |-
+      Distribute: $4p + 4 + 6p - 12 = 3p$, so $10p - 8 = 3p$.
+
+      Subtract $3p$ and add 8: $7p = 8$, so $p = \frac{8}{7}$.
+
+  - key: linear-eq-one-var-m08
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      If $6x - \frac{1}{3} = -7$, what is the value of $18x - 1$?
+    choices:
+      - body: '$-21$'
+        correct: true
+      - body: '$-7$'
+      - body: '$-\frac{20}{3}$'
+      - body: '$-\frac{10}{9}$'
+    solution: |-
+      Multiply every term of the equation by 3: $18x - 1 = -21$.
+
+      That is exactly the expression asked for, so you don't need to solve for $x$.
+
+  - key: linear-eq-one-var-m09
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      Priya's regular wage at her job is $p$ dollars per hour for the first 8 hours of work in a day, plus 1.5 times her regular hourly wage for work in excess of 8 hours that day. On a given day, Priya worked 10 hours, and her total earnings for that day were \$198. What is Priya's regular hourly wage?
+    choices:
+      - body: '\$16.50'
+      - body: '\$17.50'
+      - body: '\$18.00'
+        correct: true
+      - body: '\$19.80'
+    solution: |-
+      She earned $p$ for each of 8 hours, plus $1.5p$ for each of the 2 extra hours: $8p + 2(1.5p) = 198$.
+
+      So $11p = 198$ and $p = 18$.
+
+  - key: linear-eq-one-var-m10
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      The width of a rectangular garden bed is $w$ meters. The length of the garden bed is 8 meters longer than its width. Which of the following expresses the perimeter, in meters, of the garden bed in terms of $w$?
+    choices:
+      - body: '$2w + 8$'
+      - body: '$4w + 8$'
+      - body: '$w^2 + 8w$'
+      - body: '$4w + 16$'
+        correct: true
+    solution: |-
+      The length is $w + 8$.
+
+      Perimeter $= 2(\text{width} + \text{length}) = 2(w + w + 8) = 4w + 16$.
+
+  - key: linear-eq-one-var-m11
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      If $3(x - 4) + 4(x - 4) = 35$, what is the value of $x - 4$?
+    choices:
+      - body: '$9$'
+      - body: '$13$'
+      - body: '$5$'
+        correct: true
+      - body: '$35$'
+    solution: |-
+      Treat $(x - 4)$ as one quantity and combine: $3(x - 4) + 4(x - 4) = 7(x - 4)$.
+
+      So $7(x - 4) = 35$ and $x - 4 = 5$.
+
+  - key: linear-eq-one-var-m12
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      $$\frac{1}{3}(x + 4) - \frac{1}{5}(x + 4) = 6$$
+
+      What value of $x$ is the solution to the given equation?
+    choices:
+      - body: '$41$'
+        correct: true
+      - body: '$45$'
+      - body: '$86$'
+      - body: '$90$'
+    solution: |-
+      Combine the like terms: $\left(\frac{1}{3} - \frac{1}{5}\right)(x + 4) = \frac{2}{15}(x + 4) = 6$.
+
+      Multiply both sides by $\frac{15}{2}$: $x + 4 = 45$, so $x = 41$.
+
+  - key: linear-eq-one-var-m13
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      A candle is made of 20 ounces of wax. When the candle is burning, the amount of wax in the candle decreases by 1 ounce every 3 hours. If 8 ounces of wax remain in this candle, for how many hours has it been burning?
+    choices:
+      - body: '$4$'
+      - body: '$12$'
+      - body: '$24$'
+      - body: '$36$'
+        correct: true
+    solution: |-
+      The candle has burned $20 - 8 = 12$ ounces of wax.
+
+      At 1 ounce every 3 hours, that takes $12 \cdot 3 = 36$ hours.
+
+  - key: linear-eq-one-var-m14
+    type: student_response
+    difficulty: medium
+    prompt: |-
+      If $2(4t - 5) + t = 35 + 5t$, what is the value of $4t$?
+    answers:
+      - "45"
+    solution: |-
+      Distribute and combine: $8t - 10 + t = 35 + 5t$, so $9t - 10 = 35 + 5t$.
+
+      Subtract $5t$ and add 10: $4t = 45$.
+
+  - key: linear-eq-one-var-m15
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      If $7(x + 3) = 5(x + 3) + 38$, what is the value of $x + 3$?
+    choices:
+      - body: '$16$'
+      - body: '$19$'
+        correct: true
+      - body: '$38$'
+      - body: '$41$'
+    solution: |-
+      Subtract $5(x + 3)$ from both sides: $2(x + 3) = 38$.
+
+      Divide by 2: $x + 3 = 19$. (The value of $x$ itself is 16.)
+
+  - key: linear-eq-one-var-m16
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      The cost to rent a party tent from a certain company is \$600 for the first 3 hours and an additional \$40 per hour for each hour after the first 3 hours. If the total cost to rent the tent from the company for $t$ hours, where $t > 3$, is \$840, which equation represents this situation?
+    choices:
+      - body: '$600(t - 3) + 40t = 840$'
+      - body: '$600(3t) + 40t = 840$'
+      - body: '$600 + 40(t - 3) = 840$'
+        correct: true
+      - body: '$600 + 40(3t) = 840$'
+    solution: |-
+      The first 3 hours cost a flat \$600. The remaining $t - 3$ hours cost \$40 each, which is $40(t - 3)$.
+
+      Total: $600 + 40(t - 3) = 840$.
+
+  - key: linear-eq-one-var-m17
+    type: student_response
+    difficulty: medium
+    prompt: |-
+      A bike shop earns revenue of \$15 for each bike rented for the day. On Saturday, the shop earned \$335 in profit from renting bikes after paying daily expenses of \$130. How many bikes did the shop rent on Saturday? $(\text{profit} = \text{total revenue} - \text{total expenses})$
+    answers:
+      - "31"
+    solution: |-
+      Let $b$ be the number of bikes rented. Revenue is $15b$, so $15b - 130 = 335$.
+
+      Add 130: $15b = 465$. Divide by 15: $b = 31$.
+
+  - key: linear-eq-one-var-m18
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      If $58 = 22 + 3(x - 5)$, what is the value of $3(x - 5)$?
+    choices:
+      - body: '$12$'
+      - body: '$22$'
+      - body: '$36$'
+        correct: true
+      - body: '$80$'
+    solution: |-
+      Subtract 22 from both sides: $58 - 22 = 3(x - 5)$, so $3(x - 5) = 36$.
+
+      (Solving for $x$ is not needed. Note $x - 5 = 12$, which is a different quantity.)
+
+  - key: linear-eq-one-var-m19
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      A bakery makes and sells loaves of bread. It calculates its monthly profit, in dollars, by subtracting its fixed monthly costs, in dollars, from its monthly sales revenue, in dollars. The equation $9{,}600 = 4.50x - 2{,}400$ represents this situation for a month in which $x$ loaves are made and sold. Which statement is the best interpretation of $4.50$ in this context?
+    choices:
+      - body: The monthly sales revenue, in dollars, from selling $x$ loaves
+      - body: The monthly cost, in dollars, of making each loaf
+      - body: The monthly cost, in dollars, of making $x$ loaves
+      - body: The monthly sales revenue, in dollars, from each loaf sold
+        correct: true
+    solution: |-
+      Profit = revenue − fixed costs. In $9{,}600 = 4.50x - 2{,}400$, the profit is 9,600 and the fixed cost is 2,400.
+
+      That leaves $4.50x$ as the revenue from $x$ loaves, so 4.50 is the revenue, in dollars, from each loaf sold.
+
+  # ---------------------------------------------------------------- HARD
+  - key: linear-eq-one-var-h01
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      Dana used a conveyor to remove grain from a storage bin at a constant rate. The bin contained 30,000 bushels of grain when Dana began to use the conveyor. After 4 hours of using the conveyor, 25,600 bushels of grain remained in the bin. If the conveyor continues to remove grain at this rate, what is the total number of hours Dana will have been using the conveyor when 14,600 bushels of grain remain in the bin?
+    choices:
+      - body: '$10$'
+      - body: '$12$'
+      - body: '$14$'
+        correct: true
+      - body: '$18$'
+    solution: |-
+      In 4 hours the conveyor removed $30{,}000 - 25{,}600 = 4{,}400$ bushels, a rate of $1{,}100$ bushels per hour.
+
+      To get down to 14,600 bushels it must remove $30{,}000 - 14{,}600 = 15{,}400$ bushels, which takes $\frac{15{,}400}{1{,}100} = 14$ hours in total.
+
+      (10 is only the number of *additional* hours after the first 4.)
+
+  - key: linear-eq-one-var-h02
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      Jordan drives an average of 120 miles each week. Jordan's car can travel an average of 20 miles per gallon of gasoline. Jordan would like to reduce weekly gasoline spending by \$6. Assuming gasoline costs \$3 per gallon, which equation can Jordan use to determine how many fewer average miles, $m$, to drive each week?
+    choices:
+      - body: '$\frac{3}{20}m = 6$'
+        correct: true
+      - body: '$\frac{20}{3}m = 114$'
+      - body: '$\frac{3}{20}m = 114$'
+      - body: '$\frac{20}{3}m = 6$'
+    solution: |-
+      Driving $m$ fewer miles saves $\frac{m}{20}$ gallons of gasoline. At \$3 per gallon, that saves $3 \cdot \frac{m}{20} = \frac{3}{20}m$ dollars.
+
+      Set the savings equal to \$6: $\frac{3}{20}m = 6$. (So $m = 40$.) The 120 miles is not needed.
+
+  - key: linear-eq-one-var-h03
+    type: student_response
+    difficulty: hard
+    prompt: |-
+      $$4(kx + 9) = \frac{60}{13}x + 40$$
+
+      In the given equation, $k$ is a constant. The equation has no solution. What is the value of $k$?
+    answers:
+      - "15/13"
+    solution: |-
+      Distribute on the left: $4kx + 36 = \frac{60}{13}x + 40$.
+
+      For no solution, the $x$-coefficients must be equal while the constants differ. The constants are $36 \neq 40$, good. So $4k = \frac{60}{13}$, which gives $k = \frac{15}{13}$.
+
+  - key: linear-eq-one-var-h04
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A certain product costs a company \$48 to make. The product is sold by a salesperson who earns a commission equal to 15% of the sales price. The profit the company makes for each unit is equal to the sales price minus the combined cost of making the product and the commission. If the sales price of the product is \$120, which of the following equations gives the number of units, $u$, of the product the company sold to make a profit of \$8,640?
+    choices:
+      - body: '$(120 - 48)(1 - 0.15)u = 8{,}640$'
+      - body: '$0.85(120) - 48u = 8{,}640$'
+      - body: '$(0.15(120) + 48)u = 8{,}640$'
+      - body: '$(120(1 - 0.15) - 48)u = 8{,}640$'
+        correct: true
+    solution: |-
+      Commission per unit: $0.15(120) = 18$. Profit per unit: $120 - 48 - 18 = 54$, which can be written $120(1 - 0.15) - 48$.
+
+      Total profit is profit per unit times units: $(120(1 - 0.15) - 48)u = 8{,}640$, so $u = 160$.
+
+  - key: linear-eq-one-var-h05
+    type: student_response
+    difficulty: hard
+    prompt: |-
+      $$4(t + 2) - 9(t + 2) = 35$$
+
+      What value of $t$ is the solution to the given equation?
+    answers:
+      - "-9"
+    solution: |-
+      Combine the like terms $(t + 2)$: $4(t + 2) - 9(t + 2) = -5(t + 2)$.
+
+      So $-5(t + 2) = 35$, giving $t + 2 = -7$ and $t = -9$.
+
+  - key: linear-eq-one-var-h06
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A realty group purchased a property in cash and received a 25% discount off the original price along with an additional 20% off the discounted price. The group paid \$176,000 for the property. Which of the following best approximates the original price, in dollars, of the property?
+    choices:
+      - body: '\$220,000'
+      - body: '\$293,300'
+        correct: true
+      - body: '\$234,700'
+      - body: '\$320,000'
+    solution: |-
+      Let $P$ be the original price. After the 25% discount the price is $0.75P$. The extra 20% off *that* price leaves $0.80(0.75P) = 0.60P$.
+
+      So $0.60P = 176{,}000$ and $P \approx 293{,}333$.
+
+      Discounts applied one after another don't add: treating them as 45% off would give \$320,000.
+
+  - key: linear-eq-one-var-h07
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      Each side of a 38-sided polygon has one of three lengths. The number of sides with length 7 centimeters (cm) is 4 times the number of sides with length 2 cm. There are 8 sides with length 5 cm. If $n$ is the number of sides with length 2 cm, which equation must be true for the value of $n$?
+    choices:
+      - body: '$7n + 2n + 5(8) = 38$'
+      - body: '$4n + 8 = 38$'
+      - body: '$7(4n) + 2n + 5(8) = 38$'
+      - body: '$5n + 8 = 38$'
+        correct: true
+    solution: |-
+      Count the *sides*, not the lengths. There are $n$ sides of 2 cm, $4n$ sides of 7 cm, and 8 sides of 5 cm. The total number of sides is 38:
+
+      $n + 4n + 8 = 38$, so $5n + 8 = 38$ (and $n = 6$).
+
+  - key: linear-eq-one-var-h08
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      If $\frac{x + 9}{4} = \frac{x + 9}{7}$, the value of $x + 9$ is between which of the following pairs of values?
+    choices:
+      - body: '$-9$ and $-5$'
+      - body: '$-3$ and $3$'
+        correct: true
+      - body: '$4$ and $8$'
+      - body: '$9$ and $13$'
+    solution: |-
+      Cross-multiply: $7(x + 9) = 4(x + 9)$.
+
+      Subtract $4(x + 9)$: $3(x + 9) = 0$, so $x + 9 = 0$. That is between $-3$ and $3$.
+
+      (Two different fractions with the same numerator can only be equal when the numerator is 0.)
+
+  - key: linear-eq-one-var-h09
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      The equation $4x + 10 = a(x + b)$, where $a$ and $b$ are constants, has no solutions. Which of the following must be true?
+
+      I. $a = 4$
+
+      II. $b = 10$
+
+      III. $b \neq \frac{5}{2}$
+    choices:
+      - body: I only
+      - body: I and II only
+      - body: I and III only
+        correct: true
+      - body: II and III only
+    solution: |-
+      Distribute: $4x + 10 = ax + ab$.
+
+      No solution requires the same $x$-coefficient, so $a = 4$ (I is true), and different constants, so $ab \neq 10$. With $a = 4$ that means $4b \neq 10$, so $b \neq \frac{5}{2}$ (III is true).
+
+      Nothing forces $b = 10$, so II is not required.
+
+  - key: linear-eq-one-var-h10
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A science teacher is preparing 9 stations of a science laboratory. Each station will have either Experiment A materials or Experiment B materials, but not both. Experiment A requires 7 grams of baking soda, and Experiment B requires 3 grams of baking soda. If $x$ is the number of stations that will be set up for Experiment A and the remaining stations will be set up for Experiment B, which of the following expressions represents the total number of grams of baking soda required?
+    choices:
+      - body: '$10x$'
+      - body: '$21x$'
+      - body: '$4x + 27$'
+        correct: true
+      - body: '$10x + 27$'
+    solution: |-
+      There are $9 - x$ stations for Experiment B.
+
+      Total baking soda: $7x + 3(9 - x) = 7x + 27 - 3x = 4x + 27$.
+
+  - key: linear-eq-one-var-h11
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A factory makes 12-inch, 8-inch, and 5-inch bolts. During a certain day, the number of 12-inch bolts the factory makes is 3 times the number $n$ of 8-inch bolts, and the number of 5-inch bolts is 18. During this day, the factory makes 90 bolts total. Which equation represents this situation?
+    choices:
+      - body: '$12(3n) + 8n + 5(18) = 90$'
+      - body: '$12n + 8n + 5n = 90$'
+      - body: '$3n + 18 = 90$'
+      - body: '$4n + 18 = 90$'
+        correct: true
+    solution: |-
+      The counts are $3n$ twelve-inch bolts, $n$ eight-inch bolts, and 18 five-inch bolts. The total *number* of bolts is 90:
+
+      $3n + n + 18 = 90$, so $4n + 18 = 90$. (The inch sizes are not multiplied in, since they are lengths, not counts.)
+
+  - key: linear-eq-one-var-h12
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      How many solutions does the equation $8(5x - 3) = -10(3 - 4x)$ have?
+    choices:
+      - body: Exactly one
+      - body: Exactly two
+      - body: Infinitely many
+      - body: Zero
+        correct: true
+    solution: |-
+      Distribute: $40x - 24 = -30 + 40x$.
+
+      Subtract $40x$ from both sides: $-24 = -30$, which is false for every $x$. So the equation has zero solutions.
+
+  - key: linear-eq-one-var-h13
+    type: student_response
+    difficulty: hard
+    prompt: |-
+      If $\frac{x - 5}{7} = \frac{x - 5}{9}$, what is the value of $3x - 15$?
+    answers:
+      - "0"
+    solution: |-
+      Two different denominators with equal fractions means the numerator must be 0: $x - 5 = 0$.
+
+      So $3x - 15 = 3(x - 5) = 0$.
+
+  - key: linear-eq-one-var-h14
+    type: student_response
+    difficulty: hard
+    prompt: |-
+      What value of $t$ is the solution to the equation $0.5t - 0.37 = 3.5(t - 0.02) + 0.9$?
+    answers:
+      - "-0.4"
+    solution: |-
+      Distribute: $0.5t - 0.37 = 3.5t - 0.07 + 0.9$, so $0.5t - 0.37 = 3.5t + 0.83$.
+
+      Subtract $0.5t$ and subtract 0.83: $-1.2 = 3t$.
+
+      So $t = -0.4$.
+
+  - key: linear-eq-one-var-h15
+    type: student_response
+    difficulty: hard
+    prompt: |-
+      A pizzeria makes 12-inch, 10-inch, and 8-inch pizzas. During one day, the number of 12-inch pizzas it makes is 3 times the number $n$ of 10-inch pizzas, and the number of 8-inch pizzas it makes is 7. The pizzeria makes 55 pizzas total that day. How many 10-inch pizzas does it make?
+    answers:
+      - "12"
+    solution: |-
+      The counts are $3n$, $n$, and 7, and they total 55: $3n + n + 7 = 55$.
+
+      So $4n = 48$ and $n = 12$.
+
+  - key: linear-eq-one-var-h16
+    type: student_response
+    difficulty: hard
+    prompt: |-
+      $$\frac{10x + 15}{5} - \frac{s}{7} = r(x - 4)$$
+
+      In the given equation, $s$ and $r$ are constants, and $s > 0$. If the equation has infinitely many solutions, what is the value of $s$?
+    answers:
+      - "77"
+    solution: |-
+      Simplify the left side: $2x + 3 - \frac{s}{7}$. Distribute the right side: $rx - 4r$.
+
+      Matching the $x$-coefficients gives $r = 2$. Matching the constants: $3 - \frac{s}{7} = -4r = -8$, so $\frac{s}{7} = 11$ and $s = 77$.
