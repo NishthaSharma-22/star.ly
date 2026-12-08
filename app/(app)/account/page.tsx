@@ -10,11 +10,11 @@ async function AccountContent() {
       <h1 className="text-2xl font-semibold">Account</h1>
       <section className="flex flex-col gap-1">
         <p>
-          <span className="text-muted-foreground">Name:</span>
+          <span className="text-muted-foreground">Name: </span>
           {user.name}
         </p>
         <p>
-          <span className="text-muted-foreground">Email:</span>
+          <span className="text-muted-foreground">Email: </span>
           {user.email}
         </p>
       </section>
