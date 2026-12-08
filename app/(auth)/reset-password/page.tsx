@@ -1,3 +1,4 @@
+import Loading from "@/components/AppUI/Loading";
 import { ResetPassWordForm } from "@/components/Auth/ResetPasswordForm";
 import {
   Card,
@@ -46,7 +47,7 @@ export default function ResetPasswordPage({ searchParams }: PageProps) {
         </CardHeader>
         <CardContent>
           <Suspense
-            fallback={<div className="text-center mt-20">Loading...</div>}
+            fallback={<Loading />}
           >
             <ResetContent searchParams={searchParams} />
           </Suspense>

@@ -7,6 +7,7 @@ import { getSolvedCount, hasAttemptedTrack } from "@/lib/progress";
 import type { Track } from "@/db/schema";
 import Link from "next/link";
 import { Suspense } from "react";
+import Loading from "@/components/AppUI/Loading";
 
 const COURSES: { track: Track; title: string }[] = [
   { track: "sat", title: "SAT Math" },
@@ -82,7 +83,7 @@ async function DashboardContent() {
 export default function DashboardPage() {
   return (
     <main className="px-4 mx-auto w-full max-w-5xl">
-      <Suspense fallback={<p className="text-center">Loading...</p>}>
+      <Suspense fallback={<Loading />}>
         <DashboardContent />
       </Suspense>
     </main>

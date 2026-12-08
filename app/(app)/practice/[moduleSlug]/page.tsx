@@ -1,3 +1,4 @@
+import Loading from "@/components/AppUI/Loading";
 import { SkillCard } from "@/components/Practice/SkillCard";
 import { requireSession } from "@/lib/auth-utils";
 import { getModuleOverview } from "@/lib/practice";
@@ -53,7 +54,7 @@ async function ModuleContent({ params }: PageProps) {
 export default function ModulePage({ params }: PageProps) {
   return (
     <main className="mx-auto flex w-full max-w-2xl flex-col gap-6 p-4">
-      <Suspense fallback={<div className="text-center mt-20">Loading...</div>}>
+      <Suspense fallback={<Loading />}>
         <ModuleContent params={params} />
       </Suspense>
     </main>

@@ -1,4 +1,5 @@
 import { DeleteAccountForm } from "@/components/Account/DeleteAccountForm";
+import Loading from "@/components/AppUI/Loading";
 import { requireSession } from "@/lib/auth-utils";
 import { Suspense } from "react";
 
@@ -29,7 +30,7 @@ async function AccountContent() {
 export default function AccountPage() {
   return (
     <main className="mx-auto flex w-full max-w-2xl flex-col gap-6 p-4">
-      <Suspense fallback={<div className="text-center mt-20">Loading...</div>}>
+      <Suspense fallback={<Loading />}>
         <AccountContent />
       </Suspense>
     </main>
