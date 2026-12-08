@@ -1,3 +1,4 @@
+import Loading from "@/components/AppUI/Loading";
 import { ProblemForm } from "@/components/Practice/ProblemForm";
 import { requireSession } from "@/lib/auth-utils";
 import { DIFFICULTY_LABELS } from "@/lib/difficulty";
@@ -53,7 +54,7 @@ async function PracticeContent({ params }: PageProps) {
 export default function PracticePage({ params }: PageProps) {
   return (
     <main className="mx-auto flex w-full max-w-2xl flex-col gap-6 p-4">
-      <Suspense fallback={<div className="text-center mt-20">Loading...</div>}>
+      <Suspense fallback={<Loading />}>
         <PracticeContent params={params} />
       </Suspense>
     </main>
