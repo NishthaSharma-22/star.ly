@@ -1,9 +1,9 @@
 import { and, asc, count, countDistinct, eq } from "drizzle-orm";
 import { db } from "@/db";
-import { attempts, modules, problems, skills } from "@/db/schema";
+import { attempts, modules, problems, skills, type Track } from "@/db/schema";
 import { summarizeDashboard } from "@/lib/dashboard-summary";
 
-export async function getDashboard(userId: string) {
+export async function getDashboard(userId: string, track: Track) {
   const [skillRows, solvedRows] = await Promise.all([
     db
       .select({
@@ -21,6 +21,7 @@ export async function getDashboard(userId: string) {
         problems,
         and(eq(problems.skillId, skills.id), eq(problems.status, "published")),
       )
+      .where(eq(modules.track, track))
       .groupBy(skills.id, modules.id)
       .orderBy(asc(modules.position), asc(skills.position)),
     db

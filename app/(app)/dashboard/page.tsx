@@ -9,7 +9,7 @@ import { Suspense } from "react";
 async function DashboardContent() {
   const { user } = await requireSession();
   const [solved, dashboard] = await Promise.all([
-    getSolvedCount(user.id),
+    getSolvedCount(user.id, "sat"),
     getDashboard(user.id)
   ])
   return (
