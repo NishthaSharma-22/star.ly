@@ -1,10 +1,10 @@
-import { and, asc, count, countDistinct, eq } from "drizzle-orm";
+import { and, asc, count, countDistinct, desc, eq } from "drizzle-orm";
 import { db } from "@/db";
-import { attempts, modules, problems, skills } from "@/db/schema";
+import { attempts, modules, problems, skills, type Track } from "@/db/schema";
 import { summarizeDashboard } from "@/lib/dashboard-summary";
 
-export async function getDashboard(userId: string) {
-  const [skillRows, solvedRows] = await Promise.all([
+export async function getDashboard(userId: string, track: Track) {
+  const [skillRows, solvedRows, lastRows] = await Promise.all([
     db
       .select({
         moduleSlug: modules.slug,
@@ -21,6 +21,7 @@ export async function getDashboard(userId: string) {
         problems,
         and(eq(problems.skillId, skills.id), eq(problems.status, "published")),
       )
+      .where(eq(modules.track, track))
       .groupBy(skills.id, modules.id)
       .orderBy(asc(modules.position), asc(skills.position)),
     db
@@ -38,6 +39,15 @@ export async function getDashboard(userId: string) {
         ),
       )
       .groupBy(problems.skillId),
+    db
+      .select({ moduleSlug: modules.slug, skillSlug: skills.slug })
+      .from(attempts)
+      .innerJoin(problems, eq(attempts.problemId, problems.id))
+      .innerJoin(skills, eq(problems.skillId, skills.id))
+      .innerJoin(modules, eq(skills.moduleId, modules.id))
+      .where(and(eq(attempts.userId, userId), eq(modules.track, track)))
+      .orderBy(desc(attempts.createdAt))
+      .limit(1),
   ]);
 
   const solvedBySkill = new Map(
@@ -45,14 +55,17 @@ export async function getDashboard(userId: string) {
   );
 
   return summarizeDashboard(
-    skillRows.map((row) => ({
-      moduleSlug: row.moduleSlug,
-      moduleName: row.moduleName,
-      moduleDescription: row.moduleDescription,
-      skillSlug: row.skillSlug,
-      skillName: row.skillName,
-      total: Number(row.total),
-      solved: solvedBySkill.get(row.skillId) ?? 0,
-    })),
+    skillRows.map(
+      (row) => ({
+        moduleSlug: row.moduleSlug,
+        moduleName: row.moduleName,
+        moduleDescription: row.moduleDescription,
+        skillSlug: row.skillSlug,
+        skillName: row.skillName,
+        total: Number(row.total),
+        solved: solvedBySkill.get(row.skillId) ?? 0,
+      }),
+      lastRows[0] ?? null,
+    ),
   );
 }

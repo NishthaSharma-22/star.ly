@@ -1,4 +1,13 @@
-import { and, asc, countDistinct, eq, sql, count, inArray, max } from "drizzle-orm";
+import {
+  and,
+  asc,
+  countDistinct,
+  eq,
+  sql,
+  count,
+  inArray,
+  max,
+} from "drizzle-orm";
 import { db } from "@/db";
 import {
   attempts,
@@ -6,6 +15,7 @@ import {
   problemChoices,
   problems,
   skills,
+  Track,
 } from "@/db/schema";
 import { pickProblemId } from "./picker";
 
@@ -81,6 +91,7 @@ export async function getNextProblem(skillId: string, userId: string) {
 
   return { ...problem, choices };
 }
+
 export async function getModuleOverview(moduleSlug: string, userId: string) {
   const [mod] = await db
     .select({
@@ -147,4 +158,27 @@ export async function getModuleOverview(moduleSlug: string, userId: string) {
       }))
       .filter((skill) => skill.total > 0),
   };
+}
+
+export async function getModulesByTrack(track: Track) {
+  const rows = await db
+    .select({
+      slug: modules.slug,
+      name: modules.name,
+      description: modules.description,
+      total: count(problems.id),
+    })
+    .from(modules)
+    .leftJoin(skills, eq(skills.moduleId, modules.id))
+    .leftJoin(
+      problems,
+      and(eq(problems.skillId, skills.id), eq(problems.status, "published")),
+    )
+    .where(eq(modules.track, track))
+    .groupBy(modules.id)
+    .orderBy(asc(modules.position));
+
+  return rows
+    .map((row) => ({ ...row, total: Number(row.total) }))
+    .filter((row) => row.total > 0);
 }

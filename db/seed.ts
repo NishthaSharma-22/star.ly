@@ -14,6 +14,7 @@ import {
   problems,
   skills,
   solutions,
+  TRACKS,
 } from "./content-schema";
 
 config({ path: ".env.local" });
@@ -58,6 +59,7 @@ const moduleSchema = z.object({
   name: z.string().min(1),
   description: z.string().min(1),
   position: z.number().int().positive(),
+  track: z.enum(TRACKS).default("sat"),
   skills: z
     .array(
       z.object({
@@ -74,6 +76,7 @@ const moduleMetaSchema = z.object({
   name: z.string().min(1),
   description: z.string().min(1),
   position: z.number().int().positive(),
+  track: z.enum(TRACKS).default("sat"),
 });
 
 const skillFileSchema = z.object({
@@ -282,6 +285,7 @@ async function main() {
             name: mod.name,
             description: mod.description,
             position: mod.position,
+            track: mod.track,
           })
           .onConflictDoUpdate({
             target: modules.slug,
@@ -289,6 +293,7 @@ async function main() {
               name: mod.name,
               description: mod.description,
               position: mod.position,
+              track: mod.track,
             },
           })
           .returning({ id: modules.id });

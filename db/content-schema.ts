@@ -10,6 +10,10 @@ import {
   index,
 } from "drizzle-orm/pg-core";
 
+export const TRACKS = ["sat", "act"] as const;
+export type Track = (typeof TRACKS)[number]
+export const trackEnum = pgEnum("tracks", TRACKS)
+
 export const problemTypeEnum = pgEnum("problem_type", [
   "multiple_choice",
   "student_response",
@@ -28,6 +32,7 @@ export const modules = pgTable("modules", {
   name: text("name").notNull(),
   description: text("description").notNull(),
   position: smallint("position").notNull(),
+  track: trackEnum("track").notNull().default("sat"),
 });
 
 export const skills = pgTable(

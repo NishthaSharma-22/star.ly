@@ -23,13 +23,21 @@ export type UpNext = {
   href: string;
 };
 
-export function summarizeDashboard(rows: SkillRow[]) {
+export type LastSkill = { moduleSlug: string; skillSlug: string };
+
+export type DashboardSummary = {
+  modules: DashboardModule[];
+  upNext: UpNext | null;
+};
+
+export function summarizeDashboard(
+  rows: SkillRow[],
+  lastSkill: LastSkill | null = null,
+): DashboardSummary {
+  const playable = rows.filter((row) => row.total > 0);
   const byModule = new Map<string, DashboardModule>();
-  let upNext: UpNext | null = null;
 
-  for (const row of rows) {
-    if (row.total === 0) continue;
-
+  for (const row of playable) {
     const mod = byModule.get(row.moduleSlug) ?? {
       slug: row.moduleSlug,
       name: row.moduleName,
@@ -41,15 +49,29 @@ export function summarizeDashboard(rows: SkillRow[]) {
     mod.total += row.total;
     mod.solved += row.solved;
     byModule.set(row.moduleSlug, mod);
+  }
+  let start = lastSkill
+    ? playable.findIndex(
+        (r) =>
+          r.moduleSlug === lastSkill.moduleSlug &&
+          r.skillSlug === lastSkill.skillSlug,
+      )
+    : 0;
+  if (start === -1) start = 0;
 
-    if (!upNext && row.solved < row.total) {
+  let upNext: UpNext | null = null;
+  for (let k = 0; k < playable.length; k++) {
+    const row = playable[(start + k) % playable.length];
+    if (row.solved < row.total) {
       upNext = {
         topic: row.skillName,
         moduleName: row.moduleName,
         href: `/practice/${row.moduleSlug}/${row.skillSlug}`,
       };
+      break;
     }
   }
+
   const modules = [...byModule.values()].map((mod) => ({
     ...mod,
     progress: Math.min(100, Math.round((mod.solved / mod.total) * 100)),

@@ -1,15 +1,44 @@
 import { and, countDistinct, eq } from "drizzle-orm";
 import { db } from "@/db";
-import { attempts } from "@/db/schema";
+import { attempts, modules, problems, skills, Track } from "@/db/schema";
 // import { DIFFICULTIES, type Difficulty } from "@/lib/difficulty";
 
-export async function getSolvedCount(userId: string): Promise<number> {
+export async function getSolvedCount(
+  userId: string,
+  track: Track,
+): Promise<number> {
   const [row] = await db
     .select({ solved: countDistinct(attempts.problemId) })
     .from(attempts)
-    .where(and(eq(attempts.userId, userId), eq(attempts.isCorrect, true)));
+    .innerJoin(problems, eq(attempts.problemId, problems.id))
+    .innerJoin(skills, eq(problems.skillId, skills.id))
+    .innerJoin(modules, eq(skills.moduleId, modules.id))
+    .where(
+      and(
+        eq(attempts.userId, userId),
+        eq(attempts.isCorrect, true),
+        eq(problems.status, "published"),
+        eq(modules.track, track),
+      ),
+    );
 
   return Number(row?.solved ?? 0);
+}
+
+export async function hasAttemptedTrack(
+  userId: string,
+  track: Track,
+): Promise<boolean> {
+  const [row] = await db
+    .select({ problemId: attempts.problemId })
+    .from(attempts)
+    .innerJoin(problems, eq(attempts.problemId, problems.id))
+    .innerJoin(skills, eq(problems.skillId, skills.id))
+    .innerJoin(modules, eq(skills.moduleId, modules.id))
+    .where(and(eq(attempts.userId, userId), eq(modules.track, track)))
+    .limit(1);
+
+  return row !== undefined;
 }
 
 // export type DifficultyCounts = Record<

@@ -43,6 +43,13 @@
       "when": 1793343428036,
       "tag": "0005_past_millenium_guard",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796709621730,
+      "tag": "0006_wonderful_photon",
+      "breakpoints": true
     }
   ]
 }
