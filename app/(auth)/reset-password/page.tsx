@@ -45,7 +45,9 @@ export default function ResetPasswordPage({ searchParams }: PageProps) {
           </CardDescription>
         </CardHeader>
         <CardContent>
-          <Suspense fallback={<p>Loading...</p>}>
+          <Suspense
+            fallback={<div className="text-center mt-20">Loading...</div>}
+          >
             <ResetContent searchParams={searchParams} />
           </Suspense>
         </CardContent>

@@ -1,6 +1,9 @@
 import { SkillCard } from "@/components/Practice/SkillCard";
 import { requireSession } from "@/lib/auth-utils";
 import { getModuleOverview } from "@/lib/practice";
+import { TRACK_TITLES } from "@/lib/tracks";
+import { ArrowLeftIcon } from "lucide-react";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 
@@ -16,13 +19,20 @@ async function ModuleContent({ params }: PageProps) {
 
   return (
     <>
-      <div>
-        <h1>{overview.name}</h1>
-        <p>{overview.description}</p>
+      <div className="mt-10">
+        <Link
+          href={`/practice/${overview.track}`}
+          className="text-sm underline flex items-center gap-1 my-2"
+        >
+          <ArrowLeftIcon size={20} />
+          Back to {TRACK_TITLES[overview.track]}
+        </Link>
+        <h1 className="text-xl text-center">{overview.name}</h1>
+        {/* <p className="text-sm text-accent-foreground">{overview.description}</p> */}
       </div>
 
       {overview.skills.length > 0 ? (
-        <div>
+        <div className="flex flex-col gap-4">
           {overview.skills.map((skill) => (
             <SkillCard
               key={skill.slug}
@@ -40,12 +50,12 @@ async function ModuleContent({ params }: PageProps) {
   );
 }
 
-export default function ModulePage({params}: PageProps){
-    return(
-        <main className="mx-auto flex w-full max-w-2xl flex-col gap-6 p-4">
-            <Suspense fallback={<p>Loading...</p>}>
-                <ModuleContent params={params} />
-            </Suspense>
-        </main>
-    )
+export default function ModulePage({ params }: PageProps) {
+  return (
+    <main className="mx-auto flex w-full max-w-2xl flex-col gap-6 p-4">
+      <Suspense fallback={<div className="text-center mt-20">Loading...</div>}>
+        <ModuleContent params={params} />
+      </Suspense>
+    </main>
+  );
 }

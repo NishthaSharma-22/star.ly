@@ -11,19 +11,18 @@ export function SkillCard({ href, name, solved, total }: SkillCardProps) {
   const percent = total === 0 ? 0 : Math.round((solved / total) * 100);
 
   return (
-    <Link href={href} className="">
-      <div>
-        <h3>{name}</h3>
-        <span>
-          {solved} of {total} solved
-        </span>
-      </div>
-      <div>
-        <div
-          className="h-2 rounded bg-primary"
-          style={{ width: `${percent}%` }}
-        />
-      </div>
-    </Link>
+    <div className="flex w-full gap-2 px-2 py-1">
+      <Link href={href} className="flex-1">
+        <div>
+          <h3 className="font-heading">{name}</h3>
+          <span className="text-sm text-accent-foreground">
+            {solved} of {total} solved
+          </span>
+        </div>
+        <div className="h-3 w-full overflow-hidden rounded border border-black">
+          <div className="h-full bg-primary" style={{ width: `${percent}%` }} />
+        </div>
+      </Link>
+    </div>
   );
 }

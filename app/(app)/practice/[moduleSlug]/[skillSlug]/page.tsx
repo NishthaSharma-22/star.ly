@@ -53,7 +53,7 @@ async function PracticeContent({ params }: PageProps) {
 export default function PracticePage({ params }: PageProps) {
   return (
     <main className="mx-auto flex w-full max-w-2xl flex-col gap-6 p-4">
-      <Suspense fallback={<p>Loading...</p>}>
+      <Suspense fallback={<div className="text-center mt-20">Loading...</div>}>
         <PracticeContent params={params} />
       </Suspense>
     </main>

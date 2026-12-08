@@ -98,6 +98,7 @@ export async function getModuleOverview(moduleSlug: string, userId: string) {
       id: modules.id,
       name: modules.name,
       description: modules.description,
+      track: modules.track,
     })
     .from(modules)
     .where(eq(modules.slug, moduleSlug))
@@ -149,6 +150,7 @@ export async function getModuleOverview(moduleSlug: string, userId: string) {
   return {
     name: mod.name,
     description: mod.description,
+    track: mod.track,
     skills: skillRows
       .map((row) => ({
         slug: row.slug,
