@@ -1,3 +1,4 @@
+import { ExternalLink } from "lucide-react";
 import Link from "next/link";
 
 export function UpNextCard({
@@ -10,10 +11,11 @@ export function UpNextCard({
   href: string;
 }) {
   return (
-    <div className="bg-blue-300 p-3 h-full w-full">
+    <div className="p-3 h-full w-full border border-black border-dashed">
       <Link href={href}>
         <p className="text-sm">Up Next - {moduleName}</p>
         <p className="text-xl">{topic}</p>
+        <ExternalLink />
       </Link>
     </div>
   );
