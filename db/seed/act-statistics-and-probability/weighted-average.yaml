@@ -1,0 +1,98 @@
+slug: weighted-average
+name: 'Weighted average'
+position: 3
+problems:
+  - key: act-weighted-average-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      A product online has the following ratings: 72 five-star, 36 four-star, 8 three-star, 4 two-star, and 1 one-star. What is the weighted average rating?
+    choices:
+      - body: '$3$'
+      - body: '$4.2$'
+      - body: '$4.6$'
+      - body: '$4.9$'
+      - body: 'About $4.44$'
+        correct: true
+    solution: |-
+      Multiply each rating by how many people gave it:
+
+      $72(5) + 36(4) + 8(3) + 4(2) + 1(1) = 360 + 144 + 24 + 8 + 1 = 537$
+
+      Total number of ratings: $72 + 36 + 8 + 4 + 1 = 121$.
+
+      Weighted average: $\frac{537}{121} \approx 4.44$.
+
+  - key: act-weighted-average-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      Angela has scores of 70, 56, 32, 34, and 78 on her tests. What is the minimum score she needs on her 6th test to raise her average by 7 points?
+    choices:
+      - body: '$96$'
+        correct: true
+      - body: '$61$'
+      - body: '$68$'
+      - body: '$90$'
+      - body: '$103$'
+    solution: |-
+      Current total: $70 + 56 + 32 + 34 + 78 = 270$, so her current average is $270 \div 5 = 54$.
+
+      The new average must be $54 + 7 = 61$ over 6 tests, so the new total must be $61 \times 6 = 366$.
+
+      Sixth test: $366 - 270 = 96$.
+
+  - key: act-weighted-average-03
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      The average of 8 numbers is 100. One of the numbers is changed from 60 to 67. What is the new average?
+    choices:
+      - body: '$100$'
+      - body: '$101$'
+      - body: '$107$'
+      - body: '$100.875$'
+        correct: true
+      - body: '$100.5$'
+    solution: |-
+      The original total is $8 \times 100 = 800$.
+
+      Changing 60 to 67 adds 7, so the new total is 807.
+
+      New average: $\frac{807}{8} = 100.875$.
+
+  - key: act-weighted-average-04
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      A student has scores of 80, 82, and 90 on 3 tests. What is the minimum score needed on the 4th test for the average of all 4 tests to be 80?
+    choices:
+      - body: '$70$'
+      - body: '$68$'
+        correct: true
+      - body: '$72$'
+      - body: '$76$'
+      - body: '$80$'
+    solution: |-
+      For an average of 80 over 4 tests, the total must be $80 \times 4 = 320$.
+
+      Current total: $80 + 82 + 90 = 252$.
+
+      Fourth test: $320 - 252 = 68$.
+
+  - key: act-weighted-average-05
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      A student has an average of $a$ on 3 equally weighted tests. If the highest test grade is removed, the average becomes $d$. What is the highest grade?
+    choices:
+      - body: '$3a - d$'
+      - body: '$a - d$'
+      - body: '$3a - 2d$'
+        correct: true
+      - body: '$3d - 2a$'
+      - body: '$2d - 3a$'
+    solution: |-
+      The total of all 3 tests is $3a$. The total of the other two tests is $2d$.
+
+      Highest grade $= 3a - 2d$.

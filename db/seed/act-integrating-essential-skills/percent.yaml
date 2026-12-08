@@ -1,0 +1,139 @@
+slug: percent
+name: 'Percent'
+position: 1
+problems:
+  - key: act-percent-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is 23% of 46?
+    choices:
+      - body: '$1.058$'
+      - body: '$105.8$'
+      - body: '$23$'
+      - body: '$10.58$'
+        correct: true
+      - body: '$2$'
+    solution: |-
+      $23\% = 0.23$, so $0.23 \times 46 = 10.58$.
+
+  - key: act-percent-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the price of a \$50 sweater on a 15% sale?
+    choices:
+      - body: '\$7.50'
+      - body: '\$42.50'
+        correct: true
+      - body: '\$35'
+      - body: '\$57.50'
+      - body: '\$45'
+    solution: |-
+      A 15% discount takes off $0.15 \times 50 = 7.50$ dollars.
+
+      Sale price: $50 - 7.50 = 42.50$ dollars.
+
+      (Equivalently, you pay 85% of the price: $0.85 \times 50 = 42.50$.)
+
+  - key: act-percent-03
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is 10% of 20% of 30% of 50?
+    choices:
+      - body: '$3$'
+      - body: '$0.03$'
+      - body: '$0.3$'
+        correct: true
+      - body: '$30$'
+      - body: '$0.003$'
+    solution: |-
+      Multiply the decimals: $0.1 \times 0.2 \times 0.3 \times 50$.
+
+      $0.1 \times 0.2 = 0.02$, then $0.02 \times 0.3 = 0.006$, then $0.006 \times 50 = 0.3$.
+
+  - key: act-percent-04
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      The price of a game is lowered from \$50 to \$20 for a Black Friday sale. What is the percent decrease in the cost of the game?
+    choices:
+      - body: '$40\%$'
+      - body: '$30\%$'
+      - body: '$150\%$'
+      - body: '$250\%$'
+      - body: '$60\%$'
+        correct: true
+    solution: |-
+      Percent decrease $= \frac{\text{change}}{\text{original}} \times 100\%$.
+
+      $\frac{50 - 20}{50} = \frac{30}{50} = 0.6$, which is $60\%$.
+
+  - key: act-percent-05
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      A coat is originally priced at \$100 but is marked at a 30% discount. What is the sale price of the coat after also including a 6% sales tax?
+    choices:
+      - body: '\$74.20'
+        correct: true
+      - body: '\$76'
+      - body: '\$70'
+      - body: '\$65.80'
+      - body: '\$106'
+    solution: |-
+      After the 30% discount: $100 \times 0.70 = 70$ dollars.
+
+      Add 6% tax to the sale price: $70 \times 1.06 = 74.20$ dollars.
+
+  - key: act-percent-06
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      If the price of a car goes down by 40% in year 1 and by 30% in the next year, what is the total percent decrease in the price of the car?
+    choices:
+      - body: '$70\%$'
+      - body: '$35\%$'
+      - body: '$42\%$'
+      - body: '$58\%$'
+        correct: true
+      - body: '$10\%$'
+    solution: |-
+      Each decrease multiplies the price: $0.60 \times 0.70 = 0.42$.
+
+      The car is worth 42% of its original price, so the total decrease is $100\% - 42\% = 58\%$.
+
+  - key: act-percent-07
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      If the width of a rectangle is increased by 20% and the length is decreased by 20%, what is the total percent change in the area of the rectangle?
+    choices:
+      - body: '$4\%$ increase'
+      - body: '$4\%$ decrease'
+        correct: true
+      - body: 'No change'
+      - body: '$20\%$ decrease'
+      - body: '$40\%$ increase'
+    solution: |-
+      Area is length times width, so the factors multiply: $1.20 \times 0.80 = 0.96$.
+
+      The new area is 96% of the old area, a 4% decrease.
+
+  - key: act-percent-08
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      The price of a manga is increased by 30% and then decreased by 30%. What is the total percent change?
+    choices:
+      - body: 'No change'
+      - body: '$9\%$ increase'
+      - body: '$9\%$ decrease'
+        correct: true
+      - body: '$30\%$ decrease'
+      - body: '$60\%$ decrease'
+    solution: |-
+      Multiply the factors: $1.30 \times 0.70 = 0.91$.
+
+      The final price is 91% of the original, a 9% decrease. (The 30% decrease applies to the larger, increased price.)

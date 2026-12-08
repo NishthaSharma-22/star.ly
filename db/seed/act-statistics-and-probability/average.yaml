@@ -1,0 +1,20 @@
+slug: average
+name: 'Average'
+position: 1
+problems:
+  - key: act-average-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the mean of 17, 12, 12, 45, 76, and 23?
+    choices:
+      - body: '$30$'
+      - body: '$31$'
+      - body: '$28$'
+      - body: '$\frac{185}{6}$ (about $30.83$)'
+        correct: true
+      - body: '$32$'
+    solution: |-
+      Add the numbers: $17 + 12 + 12 + 45 + 76 + 23 = 185$.
+
+      Divide by how many numbers there are (6): $\frac{185}{6} \approx 30.83$.

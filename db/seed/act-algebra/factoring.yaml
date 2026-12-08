@@ -1,0 +1,58 @@
+slug: factoring
+name: 'Factoring'
+position: 1
+problems:
+  - key: act-factoring-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the factorization of $x^2 - 9x + 20$?
+    choices:
+      - body: '$(x + 4)(x + 5)$'
+      - body: '$(x - 2)(x - 10)$'
+      - body: '$(x - 4)(x - 5)$'
+        correct: true
+      - body: '$(x - 4)(x + 5)$'
+      - body: '$(x + 4)(x - 5)$'
+    solution: |-
+      Find two numbers that multiply to 20 and add to $-9$: those are $-4$ and $-5$.
+
+      $x^2 - 9x + 20 = (x - 4)(x - 5)$
+
+  - key: act-factoring-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      If $x - 2$ is a factor of $4x^2 - 8x + k$, what is $k$?
+    choices:
+      - body: '$4$'
+      - body: '$-4$'
+      - body: '$8$'
+      - body: '$16$'
+      - body: '$0$'
+        correct: true
+    solution: |-
+      If $x - 2$ is a factor, then $x = 2$ makes the expression 0.
+
+      $4(2)^2 - 8(2) + k = 0$, so $16 - 16 + k = 0$ and $k = 0$.
+
+      (Check: $4x^2 - 8x = 4x(x - 2)$.)
+
+  - key: act-factoring-03
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the factorization of $x^3 + 5x^2 - 20x$?
+    choices:
+      - body: '$x(x^2 + 5x - 20)$'
+        correct: true
+      - body: '$x(x^2 - 5x + 20)$'
+      - body: '$x(x + 4)(x - 5)$'
+      - body: '$x(x - 4)(x + 5)$'
+      - body: '$(x + 5)(x^2 - 20)$'
+    solution: |-
+      Every term has a factor of $x$, so factor it out:
+
+      $x^3 + 5x^2 - 20x = x(x^2 + 5x - 20)$
+
+      The quadratic $x^2 + 5x - 20$ has no integer factor pair (no two integers multiply to $-20$ and add to 5), so this is fully factored.

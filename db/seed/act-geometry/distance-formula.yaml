@@ -1,0 +1,33 @@
+slug: distance-formula
+name: 'Distance formula'
+position: 2
+problems:
+  - key: act-distance-formula-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the distance between the points $(4, 8)$ and $(-9, -11)$?
+    choices:
+      - body: '$\sqrt{34}$'
+      - body: '$32$'
+      - body: '$\sqrt{530}$'
+        correct: true
+      - body: '$19$'
+      - body: '$13$'
+    solution: |-
+      $d = \sqrt{(4 - (-9))^2 + (8 - (-11))^2} = \sqrt{13^2 + 19^2} = \sqrt{169 + 361} = \sqrt{530}$
+
+  - key: act-distance-formula-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the distance between the points $(0, 22)$ and $(22, 0)$?
+    choices:
+      - body: '$22$'
+      - body: '$44$'
+      - body: '$\sqrt{22}$'
+      - body: '$11\sqrt{2}$'
+      - body: '$22\sqrt{2}$'
+        correct: true
+    solution: |-
+      $d = \sqrt{(22 - 0)^2 + (0 - 22)^2} = \sqrt{484 + 484} = \sqrt{968} = 22\sqrt{2}$

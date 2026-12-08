@@ -1,0 +1,20 @@
+slug: charges
+name: 'Charges'
+position: 2
+problems:
+  - key: act-charges-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      A taxi charges a fixed fee of 30 cents plus \$2 per mile. How much would the charge be for traveling 15 miles?
+    choices:
+      - body: '\$34.50'
+      - body: '\$32'
+      - body: '\$45'
+      - body: '\$60'
+      - body: '\$30.30'
+        correct: true
+    solution: |-
+      The fee is 30 cents $= \$0.30$. The mileage charge is $2 \times 15 = 30$ dollars.
+
+      Total: $0.30 + 30 = 30.30$ dollars.

@@ -1,0 +1,147 @@
+slug: fractions
+name: 'Fractions'
+position: 1
+problems:
+  - key: act-fractions-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      Jay and Kaylee are cutting fruit for a party. They started with 8 pounds of mango. In the first sitting, Jay cut $1\frac{3}{4}$ pounds and Kaylee cut $2\frac{4}{5}$ pounds. How many pounds of mango are still left?
+    choices:
+      - body: '$3\frac{9}{20}$'
+        correct: true
+      - body: '$4\frac{11}{20}$'
+      - body: '$3\frac{1}{2}$'
+      - body: '$3\frac{3}{4}$'
+      - body: '$3\frac{1}{5}$'
+    solution: |-
+      Mango cut: $1\frac{3}{4} + 2\frac{4}{5} = 1.75 + 2.8 = 4.55 = 4\frac{11}{20}$ pounds.
+
+      Left: $8 - 4\frac{11}{20} = 3\frac{9}{20}$ pounds.
+
+  - key: act-fractions-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      If $x + 2\frac{6}{7} = 3\frac{5}{8}$, what is $x$?
+    choices:
+      - body: '$6\frac{27}{56}$'
+      - body: '$\frac{11}{56}$'
+      - body: '$1\frac{3}{56}$'
+      - body: '$\frac{43}{56}$'
+        correct: true
+      - body: '$\frac{1}{8}$'
+    solution: |-
+      $x = 3\frac{5}{8} - 2\frac{6}{7} = \frac{29}{8} - \frac{20}{7}$
+
+      Use the common denominator 56: $\frac{203}{56} - \frac{160}{56} = \frac{43}{56}$.
+
+  - key: act-fractions-03
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      For what integers $x$ does $\frac{9}{x}$ lie between $\frac{1}{2}$ and $\frac{1}{4}$?
+    choices:
+      - body: '$18 \le x \le 36$'
+      - body: '$18 < x < 36$'
+        correct: true
+      - body: '$4.5 < x < 9$'
+      - body: '$2 < x < 4$'
+      - body: '$x > 36$'
+    solution: |-
+      We need $\frac{1}{4} < \frac{9}{x} < \frac{1}{2}$. Since $\frac{9}{x}$ must be positive, $x$ is positive, so cross-multiply:
+
+      $\frac{9}{x} < \frac{1}{2}$ gives $x > 18$, and $\frac{1}{4} < \frac{9}{x}$ gives $x < 36$.
+
+      So $18 < x < 36$, which is the integers 19 through 35. The endpoints 18 and 36 are not included because they give exactly $\frac{1}{2}$ and $\frac{1}{4}$.
+
+  - key: act-fractions-04
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      Which of the following is equivalent to $\dfrac{\frac{y}{z} + 1}{\frac{1}{y} + \frac{1}{z}}$?
+    choices:
+      - body: '$z$'
+      - body: '$yz$'
+      - body: '$y$'
+        correct: true
+      - body: '$\frac{y}{z}$'
+      - body: '$y + z$'
+    solution: |-
+      Numerator: $\frac{y}{z} + 1 = \frac{y + z}{z}$.
+
+      Denominator: $\frac{1}{y} + \frac{1}{z} = \frac{z + y}{yz}$.
+
+      Divide: $\frac{y + z}{z} \cdot \frac{yz}{y + z} = y$.
+
+  - key: act-fractions-05
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      Which of the following is equivalent to $\frac{1}{a + 5} + \frac{1}{a - 5}$?
+    choices:
+      - body: '$\frac{2}{a^2 - 25}$'
+      - body: '$\frac{2a}{a^2 + 25}$'
+      - body: '$\frac{2}{a}$'
+      - body: '$\frac{1}{a^2 - 25}$'
+      - body: '$\frac{2a}{a^2 - 25}$'
+        correct: true
+    solution: |-
+      Use the common denominator $(a + 5)(a - 5) = a^2 - 25$:
+
+      $\frac{a - 5}{(a + 5)(a - 5)} + \frac{a + 5}{(a + 5)(a - 5)} = \frac{2a}{a^2 - 25}$
+
+  - key: act-fractions-06
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      Which of the following is equivalent to $\frac{4}{z} + \frac{8}{3}$?
+    choices:
+      - body: '$\frac{8z + 12}{3z}$'
+        correct: true
+      - body: '$\frac{12}{z + 3}$'
+      - body: '$\frac{32}{3z}$'
+      - body: '$\frac{12 + z}{3z}$'
+      - body: '$\frac{8z + 4}{3z}$'
+    solution: |-
+      Use the common denominator $3z$:
+
+      $\frac{4 \cdot 3}{3z} + \frac{8 \cdot z}{3z} = \frac{12 + 8z}{3z} = \frac{8z + 12}{3z}$
+
+  - key: act-fractions-07
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      Simplify $\dfrac{\frac{d}{3} + \frac{5}{8}}{\frac{1}{2} + \frac{6}{7}}$.
+    choices:
+      - body: '$\frac{8d + 15}{228}$'
+      - body: '$\frac{56d + 105}{19}$'
+      - body: '$\frac{8d + 15}{19}$'
+      - body: '$\frac{56d + 105}{228}$'
+        correct: true
+      - body: '$\frac{56d + 105}{456}$'
+    solution: |-
+      Numerator: $\frac{d}{3} + \frac{5}{8} = \frac{8d + 15}{24}$.
+
+      Denominator: $\frac{1}{2} + \frac{6}{7} = \frac{7 + 12}{14} = \frac{19}{14}$.
+
+      Divide by multiplying by the reciprocal: $\frac{8d + 15}{24} \cdot \frac{14}{19} = \frac{14(8d + 15)}{456} = \frac{7(8d + 15)}{228} = \frac{56d + 105}{228}$.
+
+  - key: act-fractions-08
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      Which of the following is equivalent to $\frac{1}{x} + \frac{5}{x^3} + \frac{x^2 + 9}{x^7}$?
+    choices:
+      - body: '$\frac{x^6 + 5x^4 + x^2 + 9}{x^3}$'
+      - body: '$\frac{x^6 + 5x^4 + x^2 + 9}{x^7}$'
+        correct: true
+      - body: '$\frac{x^6 + 5x^3 + x^2 + 9}{x^7}$'
+      - body: '$\frac{x^2 + 14}{x^7}$'
+      - body: '$\frac{x^6 + 5x^4 + x^2 + 9}{x^{11}}$'
+    solution: |-
+      Use the common denominator $x^7$:
+
+      $\frac{1}{x} = \frac{x^6}{x^7}$ and $\frac{5}{x^3} = \frac{5x^4}{x^7}$.
+
+      Add everything: $\frac{x^6 + 5x^4 + x^2 + 9}{x^7}$

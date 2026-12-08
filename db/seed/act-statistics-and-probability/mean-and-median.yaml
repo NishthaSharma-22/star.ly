@@ -1,0 +1,45 @@
+slug: mean-and-median
+name: 'Mean and median'
+position: 4
+problems:
+  - key: act-mean-and-median-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the difference between the mean and the median of the squares of the integers from 2 to 5?
+    choices:
+      - body: '$0.5$'
+      - body: '$2$'
+      - body: '$12.5$'
+      - body: '$13.5$'
+      - body: '$1$'
+        correct: true
+    solution: |-
+      The squares are $4, 9, 16, 25$.
+
+      Mean: $\frac{4 + 9 + 16 + 25}{4} = \frac{54}{4} = 13.5$.
+
+      Median: the middle two numbers are 9 and 16, so the median is $\frac{9 + 16}{2} = 12.5$.
+
+      Difference: $13.5 - 12.5 = 1$.
+
+  - key: act-mean-and-median-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the product of the mean and the median of the first 7 prime numbers?
+    choices:
+      - body: '$58$'
+        correct: true
+      - body: '$7$'
+      - body: '$41$'
+      - body: '$49$'
+      - body: '$\frac{58}{7}$'
+    solution: |-
+      The first 7 primes are $2, 3, 5, 7, 11, 13, 17$.
+
+      Mean: $\frac{2 + 3 + 5 + 7 + 11 + 13 + 17}{7} = \frac{58}{7}$.
+
+      Median: the 4th number, 7.
+
+      Product: $\frac{58}{7} \times 7 = 58$.

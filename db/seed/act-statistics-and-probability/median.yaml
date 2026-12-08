@@ -1,0 +1,35 @@
+slug: median
+name: 'Median'
+position: 2
+problems:
+  - key: act-median-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      The median of 13 numbers is 21 and all of the numbers are different. How many of the numbers are greater than 21?
+    choices:
+      - body: '$5$'
+      - body: '$6$'
+        correct: true
+      - body: '$7$'
+      - body: '$12$'
+      - body: '$13$'
+    solution: |-
+      With 13 numbers in order, the median is the 7th number. There are 6 numbers below it and 6 numbers above it. Since all the numbers are different, exactly 6 are greater than 21.
+
+  - key: act-median-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the median of 18, 12, 6, 1, 2, 13, and 33?
+    choices:
+      - body: '$13$'
+      - body: '$6$'
+      - body: '$12$'
+        correct: true
+      - body: '$11$'
+      - body: '$14$'
+    solution: |-
+      Put the numbers in order: 1, 2, 6, 12, 13, 18, 33.
+
+      There are 7 numbers, so the median is the 4th one: 12.

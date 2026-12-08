@@ -1,0 +1,54 @@
+slug: midpoint
+name: 'Midpoint'
+position: 1
+problems:
+  - key: act-midpoint-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the midpoint on the number line between 6 and 10?
+    choices:
+      - body: '$8$'
+        correct: true
+      - body: '$4$'
+      - body: '$2$'
+      - body: '$7$'
+      - body: '$16$'
+    solution: |-
+      Midpoint $= \frac{6 + 10}{2} = 8$.
+
+  - key: act-midpoint-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the midpoint of $(2, 4)$ and $(-4, 18)$?
+    choices:
+      - body: '$(3, -7)$'
+      - body: '$(3, 11)$'
+      - body: '$(-1, -7)$'
+      - body: '$(-1, 11)$'
+        correct: true
+      - body: '$(-2, 22)$'
+    solution: |-
+      Average the $x$-coordinates and the $y$-coordinates:
+
+      $\left(\frac{2 + (-4)}{2},\ \frac{4 + 18}{2}\right) = (-1, 11)$
+
+  - key: act-midpoint-03
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      The midpoint of points $A$ and $B$ is $(5, 7)$. If $A$ is $(-15, 25)$, what is $B$?
+    choices:
+      - body: '$(25, 11)$'
+      - body: '$(25, -11)$'
+        correct: true
+      - body: '$(-5, 16)$'
+      - body: '$(-25, 11)$'
+      - body: '$(10, -9)$'
+    solution: |-
+      Let $B = (x, y)$. Then $\frac{-15 + x}{2} = 5$, so $x = 25$.
+
+      And $\frac{25 + y}{2} = 7$, so $y = -11$.
+
+      $B = (25, -11)$
