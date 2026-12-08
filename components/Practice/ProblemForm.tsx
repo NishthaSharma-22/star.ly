@@ -31,25 +31,35 @@ export function ProblemForm({ problem }: { problem: ProblemData }) {
     problem.type === "multiple_choice"
       ? selected !== null
       : answer.trim() !== "";
-    function handleAction(formData: FormData){
-      formData.set("timezone", Intl.DateTimeFormat().resolvedOptions().timeZone);
-      formAction(formData)
-    }
+  function handleAction(formData: FormData) {
+    formData.set("timezone", Intl.DateTimeFormat().resolvedOptions().timeZone);
+    formAction(formData);
+  }
   return (
     <form action={handleAction}>
       <input type="hidden" name="problemId" value={problem.id} />
 
-      <div>
+      <div className="leading-8 [&_p]:mb-4">
         <MathText>{problem.prompt}</MathText>
       </div>
 
       {problem.type === "multiple_choice" ? (
         <fieldset disabled={graded}>
-          <legend>Answer Choices</legend>
           {problem.choices.map((choice, index) => (
             <label
               key={choice.id}
-              className={`flex cursor-pointer items-center gap-3 rounded-lg border p-4 transition hover:bg-muted focus-within:ring-2 ${
+              className={`flex cursor-pointer items-center gap-3 rounded-lg border p-4 mt-4 transition hover:bg-muted focus-within:bg-amber-100
+  focus-within:outline-none focus-within:ring-offset-0 border-b-3 border-black  ${
+    graded
+      ? state.status === "correct"
+        ? selected === choice.id
+          ? "bg-green-100"
+          : ""
+        : selected === choice.id
+          ? "bg-red-100"
+          : ""
+      : "hover:bg-muted focus-within:bg-amber-100"
+  }
                 selected === choice.id ? "border-primary" : ""
               }`}
             >
@@ -61,16 +71,13 @@ export function ProblemForm({ problem }: { problem: ProblemData }) {
                 onChange={() => setSelected(choice.id)}
                 className="sr-only"
               />
-              <span className="font-semibold">{letters[index]}</span>
+              <span className="font-semibold px-2">{letters[index]}</span>
               <MathText inline>{choice.body}</MathText>
             </label>
           ))}
         </fieldset>
       ) : (
-        <div>
-          <label htmlFor="answer" className="text-sm text-muted-foreground">
-            Your answer
-          </label>
+        <div className="mt-5">
           <input
             type="text"
             id="answer"
@@ -84,10 +91,6 @@ export function ProblemForm({ problem }: { problem: ProblemData }) {
             spellCheck={false}
             className="w-40 border p-3 rounded-lg"
           />
-          <p>
-            Enter a whole number, a decimal or an exact fraction. Mixed
-            fractions are not allowed.
-          </p>
         </div>
       )}
 
@@ -97,24 +100,36 @@ export function ProblemForm({ problem }: { problem: ProblemData }) {
         </p>
       )}
 
-      {graded ? (
-        <div>
-          <p>{state.status === "correct" ? "Correct!" : "Not quite."}</p>
-          {state.solutions.map((solution, index) => (
-            <div key={index}>
-              <p>Solution</p>
-              <MathText>{solution}</MathText>
+      <div>
+        {graded ? (
+          <div>
+            <p className="font-semibold text-xl pt-5">
+              {state.status === "correct" ? "Correct!" : "Not quite."}
+            </p>
+            {state.solutions.map((solution, index) => (
+              <div key={index} className="py-5">
+                <p className="text-base mb-2">Solution</p>
+                <MathText>{solution}</MathText>
+              </div>
+            ))}
+            <div className="flex justify-end">
+              <Button type="button" onClick={() => router.refresh()}>
+                Next problem
+              </Button>
             </div>
-          ))}
-          <Button type="button" onClick={() => router.refresh()}>
-            Next problem
-          </Button>
-        </div>
-      ) : (
-        <Button type="submit" disabled={!canSubmit || pending}>
-          {pending ? "Checking..." : "Check answer"}
-        </Button>
-      )}
+          </div>
+        ) : (
+          <div className="flex justify-end">
+            <Button
+              type="submit"
+              disabled={!canSubmit || pending}
+              className="mt-5 p-4"
+            >
+              {pending ? "Checking..." : "Submit"}
+            </Button>
+          </div>
+        )}
+      </div>
     </form>
   );
 }

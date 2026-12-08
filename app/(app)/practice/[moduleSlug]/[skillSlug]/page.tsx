@@ -21,22 +21,32 @@ async function PracticeContent({ params }: PageProps) {
   const problem = await getNextProblem(skill.skillId, user.id);
 
   return (
-    <>
-      <div>
+    <div className="">
+      <div className="mt-3 mb-15">
         <p className="text-sm">{skill.moduleName}</p>
         <h1 className="text-xl">{skill.skillName}</h1>
       </div>
       {problem ? (
         <>
-          <span className="bg-yellow-200 text-sm">
+          <span
+            className={`px-3 py-1 rounded-full text-sm w-fit font-medium select-none ${
+              problem.difficulty === "easy"
+                ? "bg-green-100"
+                : problem.difficulty === "medium"
+                  ? "bg-yellow-100"
+                  : "bg-red-100"
+            }`}
+          >
             {DIFFICULTY_LABELS[problem.difficulty]}
           </span>
-          <ProblemForm key={problem.id} problem={problem} />
+          <div className="mt-5">
+            <ProblemForm key={problem.id} problem={problem} />
+          </div>
         </>
       ) : (
         <p>No problems for this skill yet. Check back soon.</p>
       )}
-    </>
+    </div>
   );
 }
 
