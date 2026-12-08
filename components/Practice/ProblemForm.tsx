@@ -14,7 +14,7 @@ type ProblemData = {
   choices: { id: string; body: string }[];
 };
 
-const letters = ["A", "B", "C", "D"];
+const letters = ["A", "B", "C", "D", "E"];
 
 export function ProblemForm({ problem }: { problem: ProblemData }) {
   const router = useRouter();
