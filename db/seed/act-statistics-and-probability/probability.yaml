@@ -1,0 +1,197 @@
+slug: probability
+name: 'Probability'
+position: 5
+problems:
+  - key: act-probability-01
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      A bag contains 4 red, 9 green, and 7 white marbles. If one marble is drawn at random, what is the probability that it is not red?
+    choices:
+      - body: '$\dfrac{1}{5}$'
+      - body: '$\dfrac{9}{20}$'
+      - body: '$\dfrac{3}{4}$'
+      - body: '$\dfrac{7}{20}$'
+      - body: '$\dfrac{4}{5}$'
+        correct: true
+    solution: |-
+      There are $4 + 9 + 7 = 20$ marbles, and $9 + 7 = 16$ of them are not red. $\frac{16}{20} = \frac{4}{5}$.
+
+  - key: act-probability-02
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      The probability of Event A is $0.25$ and the probability of Event B is $0.35$. The events are mutually exclusive. What is the probability that Event A or Event B occurs?
+    choices:
+      - body: '$0.6$'
+        correct: true
+      - body: '$0.1$'
+      - body: '$0.0875$'
+      - body: '$0.4$'
+      - body: '$0.9$'
+    solution: |-
+      For mutually exclusive events, add the probabilities: $0.25 + 0.35 = 0.6$.
+
+  - key: act-probability-03
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      If you roll two standard 6-sided dice, what is the probability that the sum is 9?
+    choices:
+      - body: '$\dfrac{1}{12}$'
+      - body: '$\dfrac{1}{6}$'
+      - body: '$\dfrac{1}{18}$'
+      - body: '$\dfrac{1}{9}$'
+        correct: true
+      - body: '$\dfrac{1}{4}$'
+    solution: |-
+      The sum is 9 for (3,6), (4,5), (5,4), (6,3), which is 4 outcomes out of $6^2 = 36$. $\frac{4}{36} = \frac{1}{9}$.
+
+  - key: act-probability-04
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      If you roll two 10-sided dice numbered 1 through 10, what is the probability that the sum is 12?
+    choices:
+      - body: '$\dfrac{1}{10}$'
+      - body: '$\dfrac{9}{100}$'
+        correct: true
+      - body: '$\dfrac{11}{100}$'
+      - body: '$\dfrac{2}{25}$'
+      - body: '$\dfrac{1}{12}$'
+    solution: |-
+      The sum is 12 for (2,10), (3,9), (4,8), (5,7), (6,6), (7,5), (8,4), (9,3), (10,2): 9 outcomes out of $10^2 = 100$.
+
+  - key: act-probability-05
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      A bowl has 5 red marbles and 4 blue marbles. Two marbles are drawn without replacement. What is the probability that both are red?
+    choices:
+      - body: '$\dfrac{25}{81}$'
+      - body: '$\dfrac{5}{9}$'
+      - body: '$\dfrac{5}{18}$'
+        correct: true
+      - body: '$\dfrac{5}{16}$'
+      - body: '$\dfrac{20}{81}$'
+    solution: |-
+      $\frac{5}{9} \cdot \frac{4}{8} = \frac{20}{72} = \frac{5}{18}$. After one red marble is removed, 4 of the remaining 8 are red.
+
+  - key: act-probability-06
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A bowl has 5 red marbles and 4 blue marbles. Two marbles are drawn without replacement. What is the probability that one is red and the other is blue?
+    choices:
+      - body: '$\dfrac{40}{81}$'
+      - body: '$\dfrac{5}{18}$'
+      - body: '$\dfrac{4}{9}$'
+      - body: '$\dfrac{20}{81}$'
+      - body: '$\dfrac{5}{9}$'
+        correct: true
+    solution: |-
+      Red then blue: $\frac{5}{9} \cdot \frac{4}{8} = \frac{5}{18}$. Blue then red: $\frac{4}{9} \cdot \frac{5}{8} = \frac{5}{18}$.
+
+      Add: $\frac{5}{18} + \frac{5}{18} = \frac{5}{9}$.
+
+  - key: act-probability-07
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A bowl has 5 red, 3 blue, and 2 yellow marbles. Two marbles are drawn without replacement. What is the probability that both are the same color?
+    choices:
+      - body: '$\dfrac{14}{45}$'
+        correct: true
+      - body: '$\dfrac{7}{25}$'
+      - body: '$\dfrac{1}{3}$'
+      - body: '$\dfrac{5}{18}$'
+      - body: '$\dfrac{19}{45}$'
+    solution: |-
+      Red: $\frac{5}{10} \cdot \frac{4}{9} = \frac{20}{90}$. Blue: $\frac{3}{10} \cdot \frac{2}{9} = \frac{6}{90}$. Yellow: $\frac{2}{10} \cdot \frac{1}{9} = \frac{2}{90}$.
+
+      Total: $\frac{28}{90} = \frac{14}{45}$.
+
+  - key: act-probability-08
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      Two slips of paper, numbered from 1 through 8, are drawn without replacement from a bowl. What is the probability that the sum of the numbers is 9?
+    choices:
+      - body: '$\dfrac{1}{8}$'
+      - body: '$\dfrac{1}{16}$'
+      - body: '$\dfrac{1}{9}$'
+      - body: '$\dfrac{1}{7}$'
+        correct: true
+      - body: '$\dfrac{2}{7}$'
+    solution: |-
+      The ordered pairs that add to 9 are (1,8), (8,1), (2,7), (7,2), (3,6), (6,3), (4,5), (5,4): 8 outcomes.
+
+      The total number of ordered draws is $8 \cdot 7 = 56$ (the second draw cannot repeat the first). $\frac{8}{56} = \frac{1}{7}$.
+
+  - key: act-probability-09
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A bowl has 5 red, 4 blue, and 3 green marbles. Three marbles are drawn without replacement. What is the probability that they are all different colors?
+    choices:
+      - body: '$\dfrac{1}{22}$'
+      - body: '$\dfrac{3}{11}$'
+        correct: true
+      - body: '$\dfrac{5}{22}$'
+      - body: '$\dfrac{1}{6}$'
+      - body: '$\dfrac{2}{11}$'
+    solution: |-
+      One of each color can be drawn in $3! = 6$ orders, each with probability $\frac{5 \cdot 4 \cdot 3}{12 \cdot 11 \cdot 10}$.
+
+      $6 \cdot \frac{60}{1320} = \frac{360}{1320} = \frac{3}{11}$.
+
+  - key: act-probability-10
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      50% of the balls in a bin are red. 15% of the balls in the bin are red with a stripe. If a randomly chosen ball is red, what is the probability that it has a stripe?
+    choices:
+      - body: '$\dfrac{3}{20}$'
+      - body: '$\dfrac{1}{2}$'
+      - body: '$\dfrac{3}{10}$'
+        correct: true
+      - body: '$\dfrac{7}{10}$'
+      - body: '$\dfrac{13}{20}$'
+    solution: |-
+      Conditional probability: $P(\text{stripe} \mid \text{red}) = \frac{0.15}{0.50} = \frac{3}{10}$.
+
+  - key: act-probability-11
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      One bowl has slips of paper numbered 1 through 6, and another has slips numbered 10 through 16. One slip is drawn at random from each bowl. What is the probability that the product of the two numbers is odd?
+    choices:
+      - body: '$\dfrac{1}{2}$'
+      - body: '$\dfrac{3}{7}$'
+      - body: '$\dfrac{1}{3}$'
+      - body: '$\dfrac{9}{13}$'
+      - body: '$\dfrac{3}{14}$'
+        correct: true
+    solution: |-
+      The product is odd only if both numbers are odd. The first bowl has 3 odd numbers out of 6 and the second bowl has 3 odd numbers (11, 13, 15) out of 7.
+
+      $\frac{3}{6} \cdot \frac{3}{7} = \frac{3}{14}$.
+
+  - key: act-probability-12
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      One bowl has slips of paper numbered 1 through 6, and another has slips numbered 10 through 16. One slip is drawn at random from each bowl. What is the probability that the sum of the two numbers is odd?
+    choices:
+      - body: '$\dfrac{1}{2}$'
+        correct: true
+      - body: '$\dfrac{3}{14}$'
+      - body: '$\dfrac{4}{7}$'
+      - body: '$\dfrac{3}{7}$'
+      - body: '$\dfrac{5}{14}$'
+    solution: |-
+      The sum is odd if one number is odd and the other is even.
+
+      First odd (3 of 6) and second even (4 of 7): $\frac{3}{6} \cdot \frac{4}{7} = \frac{2}{7}$. First even (3 of 6) and second odd (3 of 7): $\frac{3}{6} \cdot \frac{3}{7} = \frac{3}{14}$.
+
+      Total: $\frac{4}{14} + \frac{3}{14} = \frac{7}{14} = \frac{1}{2}$.

@@ -1,0 +1,78 @@
+slug: circumference-and-area
+name: 'Circumference and area of circles'
+position: 6
+problems:
+  - key: act-circumference-and-area-01
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      The diameter of a circle is 14. What is its area?
+    choices:
+      - body: '$14\pi$'
+      - body: '$196\pi$'
+      - body: '$28\pi$'
+      - body: '$7\pi$'
+      - body: '$49\pi$'
+        correct: true
+    solution: |-
+      The radius is 7. Area $= \pi r^2 = 49\pi$.
+
+  - key: act-circumference-and-area-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      The circumference of a certain circle is 36 meters. What is its radius?
+    choices:
+      - body: '$\dfrac{18}{\pi}$ meters'
+        correct: true
+      - body: '$36\pi$ meters'
+      - body: '$18\pi$ meters'
+      - body: '$72\pi$ meters'
+      - body: '$\dfrac{6}{\pi}$ meters'
+    solution: |-
+      $C = 2\pi r$, so $36 = 2\pi r$ and $r = \frac{18}{\pi}$ meters.
+
+  - key: act-circumference-and-area-03
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      The circumference of a circle is $22\pi$. What is its area?
+    choices:
+      - body: '$22\pi$'
+      - body: '$484\pi$'
+      - body: '$11\pi$'
+      - body: '$121\pi$'
+        correct: true
+      - body: '$44\pi$'
+    solution: |-
+      $2\pi r = 22\pi$ gives $r = 11$. Area $= \pi(11)^2 = 121\pi$.
+
+  - key: act-circumference-and-area-04
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      In the standard $(x, y)$ coordinate plane, a circle has its center at $(7, 4)$ and is tangent to the $y$-axis. What is the area of the circle?
+    choices:
+      - body: '$16\pi$'
+      - body: '$49\pi$'
+        correct: true
+      - body: '$14\pi$'
+      - body: '$28\pi$'
+      - body: '$7\pi$'
+    solution: |-
+      The center is 7 units from the $y$-axis, so the radius is 7. Area $= \pi(7)^2 = 49\pi$.
+
+  - key: act-circumference-and-area-05
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A circle of radius 4 lies inside a circle of radius 9. What is the area inside the larger circle but outside the smaller circle?
+    choices:
+      - body: '$25\pi$'
+      - body: '$5\pi$'
+      - body: '$65\pi$'
+        correct: true
+      - body: '$97\pi$'
+      - body: '$45\pi$'
+    solution: |-
+      $\pi(9)^2 - \pi(4)^2 = 81\pi - 16\pi = 65\pi$.

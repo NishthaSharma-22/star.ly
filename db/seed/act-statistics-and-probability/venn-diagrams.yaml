@@ -1,0 +1,33 @@
+slug: venn-diagrams
+name: 'Venn diagrams'
+position: 8
+problems:
+  - key: act-venn-diagrams-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      Of 50 people, 21 play only chess, 15 play only checkers, and 6 play both. How many play neither?
+    choices:
+      - body: '$6$'
+      - body: '$14$'
+      - body: '$29$'
+      - body: '$8$'
+        correct: true
+      - body: '$12$'
+    solution: |-
+      People who play at least one game: $21 + 15 + 6 = 42$. Neither: $50 - 42 = 8$.
+
+  - key: act-venn-diagrams-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      Of 60 students, 28 take band, 22 take choir, and 9 take both. How many students take neither?
+    choices:
+      - body: '$9$'
+      - body: '$19$'
+        correct: true
+      - body: '$31$'
+      - body: '$29$'
+      - body: '$11$'
+    solution: |-
+      Band or choir: $28 + 22 - 9 = 41$ (subtract the 9 counted twice). Neither: $60 - 41 = 19$.

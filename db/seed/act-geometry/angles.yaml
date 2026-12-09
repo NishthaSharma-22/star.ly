@@ -1,0 +1,82 @@
+slug: angles
+name: 'Angles'
+position: 5
+problems:
+  - key: act-angles-01
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      In a quadrilateral, three of the interior angles measure $95°$, $110°$, and $70°$. What is the fourth angle?
+    choices:
+      - body: '$75°$'
+      - body: '$95°$'
+      - body: '$105°$'
+      - body: '$65°$'
+      - body: '$85°$'
+        correct: true
+    solution: |-
+      The angles of a quadrilateral add up to $360°$. $360 - 95 - 110 - 70 = 85$.
+
+  - key: act-angles-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      In $\triangle ABC$, $AB = AC$ and $\angle A = 44°$. What is $\angle B$?
+    choices:
+      - body: '$68°$'
+        correct: true
+      - body: '$136°$'
+      - body: '$44°$'
+      - body: '$78°$'
+      - body: '$88°$'
+    solution: |-
+      Since $AB = AC$, $\angle B = \angle C$. They share $180 - 44 = 136$ degrees, so each is $68°$.
+
+  - key: act-angles-03
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      Through how many degrees does the hour hand of a clock move between 2:10 and 4:30?
+    choices:
+      - body: '$60°$'
+      - body: '$65°$'
+      - body: '$75°$'
+      - body: '$70°$'
+        correct: true
+      - body: '$80°$'
+    solution: |-
+      The elapsed time is 2 hours 20 minutes $= \frac{7}{3}$ hours. The hour hand moves $\frac{360}{12} = 30°$ per hour.
+
+      $30 \cdot \frac{7}{3} = 70°$.
+
+  - key: act-angles-04
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      What is the angle between the hour hand and the minute hand of a clock at 4:30?
+    choices:
+      - body: '$30°$'
+      - body: '$45°$'
+        correct: true
+      - body: '$60°$'
+      - body: '$75°$'
+      - body: '$15°$'
+    solution: |-
+      At 4:30 the minute hand points at the 6, which is $180°$ from the 12. The hour hand is halfway between 4 and 5, at $4.5 \cdot 30° = 135°$.
+
+      The angle between them is $180 - 135 = 45°$.
+
+  - key: act-angles-05
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      Two interior angles of a triangle measure $50°$ and $65°$. What is the measure of the exterior angle at the third vertex?
+    choices:
+      - body: '$65°$'
+      - body: '$130°$'
+      - body: '$115°$'
+        correct: true
+      - body: '$55°$'
+      - body: '$245°$'
+    solution: |-
+      An exterior angle equals the sum of the two opposite interior angles: $50 + 65 = 115°$.

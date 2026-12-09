@@ -1,0 +1,71 @@
+slug: mixture
+name: 'Mixtures'
+position: 7
+problems:
+  - key: act-mixture-01
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      If 600 mL of a 15% alcohol solution is mixed with 400 mL of a 35% alcohol solution, what percent alcohol is the mixture?
+    choices:
+      - body: '$23\%$'
+        correct: true
+      - body: '$25\%$'
+      - body: '$50\%$'
+      - body: '$20\%$'
+      - body: '$22\%$'
+    solution: |-
+      Alcohol: $600(0.15) + 400(0.35) = 90 + 140 = 230$ mL. Total: 1000 mL.
+
+      $\frac{230}{1000} = 23\%$.
+
+  - key: act-mixture-02
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      How many liters of a 70% acid solution must be added to 6 liters of a 20% acid solution to make a 40% acid solution?
+    choices:
+      - body: '$3$'
+      - body: '$5$'
+      - body: '$6$'
+      - body: '$4$'
+        correct: true
+      - body: '$8$'
+    solution: |-
+      Let $x$ be the liters added. Acid before equals acid after: $0.2(6) + 0.7x = 0.4(6 + x)$.
+
+      $1.2 + 0.7x = 2.4 + 0.4x$, so $0.3x = 1.2$ and $x = 4$.
+
+  - key: act-mixture-03
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A bag has 8 red marbles, 5 blue marbles, and 7 green marbles. How many red marbles must be added so the probability of drawing a red marble is $\frac{3}{5}$?
+    choices:
+      - body: '$12$'
+      - body: '$10$'
+        correct: true
+      - body: '$7$'
+      - body: '$8$'
+      - body: '$5$'
+    solution: |-
+      $\frac{8 + x}{20 + x} = \frac{3}{5}$, so $5(8 + x) = 3(20 + x)$.
+
+      $40 + 5x = 60 + 3x$, so $2x = 20$ and $x = 10$.
+
+  - key: act-mixture-04
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A soccer team has won 35% of its first 40 games. How many games in a row must it win next to raise its win percentage to 50%?
+    choices:
+      - body: '$10$'
+      - body: '$14$'
+      - body: '$12$'
+        correct: true
+      - body: '$20$'
+      - body: '$8$'
+    solution: |-
+      It has won $0.35 \cdot 40 = 14$ games. After $x$ more wins in a row, the record is $\frac{14 + x}{40 + x}$ and this must equal $0.5$.
+
+      Cross-multiply: $2(14 + x) = 40 + x$, so $28 + 2x = 40 + x$ and $x = 12$.

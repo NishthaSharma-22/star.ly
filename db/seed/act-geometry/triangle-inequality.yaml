@@ -1,0 +1,33 @@
+slug: triangle-inequality
+name: 'Triangle inequality'
+position: 4
+problems:
+  - key: act-triangle-inequality-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      Two sides of a triangle have lengths 6 and 11. Which inequality gives all possible lengths $x$ of the third side?
+    choices:
+      - body: '$6 < x < 11$'
+      - body: '$5 < x < 17$'
+        correct: true
+      - body: '$5 \le x \le 17$'
+      - body: '$0 < x < 17$'
+      - body: '$11 < x < 17$'
+    solution: |-
+      The third side must be greater than the difference of the other two and less than their sum: $11 - 6 < x < 11 + 6$, so $5 < x < 17$.
+
+  - key: act-triangle-inequality-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      Two sides of a triangle have lengths 4 and 9. If the third side has an integer length, how many different lengths are possible?
+    choices:
+      - body: '$5$'
+      - body: '$6$'
+      - body: '$7$'
+        correct: true
+      - body: '$8$'
+      - body: '$9$'
+    solution: |-
+      $9 - 4 < x < 9 + 4$, so $5 < x < 13$. The integers 6 through 12 work, which is 7 lengths.

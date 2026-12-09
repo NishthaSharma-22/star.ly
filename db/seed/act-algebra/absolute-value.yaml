@@ -1,0 +1,110 @@
+slug: absolute-value
+name: 'Absolute value'
+position: 9
+problems:
+  - key: act-absolute-value-01
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      What is $|7 - x|$ when $x = 20$?
+    choices:
+      - body: '$-13$'
+      - body: '$27$'
+      - body: '$-27$'
+      - body: '$13$'
+        correct: true
+      - body: '$7$'
+    solution: |-
+      $|7 - 20| = |-13| = 13$.
+
+  - key: act-absolute-value-02
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      What is $|-19| - |8 - 30|$?
+    choices:
+      - body: '$3$'
+      - body: '$-3$'
+        correct: true
+      - body: '$41$'
+      - body: '$-41$'
+      - body: '$0$'
+    solution: |-
+      $|-19| = 19$ and $|8 - 30| = |-22| = 22$. So $19 - 22 = -3$.
+
+  - key: act-absolute-value-03
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      What is $|9 - 3| - |2 - 10|$?
+    choices:
+      - body: '$2$'
+      - body: '$14$'
+      - body: '$-2$'
+        correct: true
+      - body: '$-14$'
+      - body: '$0$'
+    solution: |-
+      $|6| - |-8| = 6 - 8 = -2$.
+
+  - key: act-absolute-value-04
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What are the solutions of $|2x - 7| = 5$?
+    choices:
+      - body: '$x = 6$ only'
+      - body: '$x = 1$ or $x = -1$'
+      - body: '$x = -6$ or $x = -1$'
+      - body: '$x = 6$ or $x = -1$'
+      - body: '$x = 6$ or $x = 1$'
+        correct: true
+    solution: |-
+      Split into two equations: $2x - 7 = 5$ gives $x = 6$, and $2x - 7 = -5$ gives $x = 1$.
+
+  - key: act-absolute-value-05
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the solution to $|x - 4| < 3$?
+    choices:
+      - body: '$1 < x < 7$'
+        correct: true
+      - body: '$x < 7$'
+      - body: '$x > 1$'
+      - body: '$x < 1$ or $x > 7$'
+      - body: '$-7 < x < -1$'
+    solution: |-
+      $|x - 4| < 3$ means $-3 < x - 4 < 3$. Add 4: $1 < x < 7$.
+
+  - key: act-absolute-value-06
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the solution to $|x - 4| < -3$?
+    choices:
+      - body: '$1 < x < 7$'
+      - body: '$x < 1$ or $x > 7$'
+      - body: '$x < 7$'
+      - body: 'There is no solution.'
+        correct: true
+      - body: 'All real numbers'
+    solution: |-
+      An absolute value is never negative, so it can never be less than $-3$. There are no solutions.
+
+  - key: act-absolute-value-07
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      The solution to $|2x - a| < 6$ is $-1 < x < 5$. What is $a$?
+    choices:
+      - body: '$2$'
+      - body: '$4$'
+        correct: true
+      - body: '$6$'
+      - body: '$-4$'
+      - body: '$8$'
+    solution: |-
+      $-6 < 2x - a < 6$ gives $\frac{a - 6}{2} < x < \frac{a + 6}{2}$.
+
+      Match to $-1 < x < 5$: $\frac{a - 6}{2} = -1$ gives $a = 4$, and $\frac{a + 6}{2} = 5$ also gives $a = 4$.

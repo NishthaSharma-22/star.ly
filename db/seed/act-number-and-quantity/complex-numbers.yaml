@@ -1,0 +1,131 @@
+slug: complex-numbers
+name: 'Complex numbers'
+position: 6
+problems:
+  - key: act-complex-numbers-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is $(4 + 3i)^2$?
+    choices:
+      - body: '$25 + 24i$'
+      - body: '$7 - 24i$'
+      - body: '$16 + 9i$'
+      - body: '$16 - 9i$'
+      - body: '$7 + 24i$'
+        correct: true
+    solution: |-
+      $(4 + 3i)(4 + 3i) = 16 + 12i + 12i + 9i^2 = 16 + 24i - 9 = 7 + 24i$.
+
+  - key: act-complex-numbers-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is $(2 + 5i)(3 - 4i)$?
+    choices:
+      - body: '$26 + 7i$'
+        correct: true
+      - body: '$-14 + 7i$'
+      - body: '$26 - 7i$'
+      - body: '$6 + 7i$'
+      - body: '$6 - 20i$'
+    solution: |-
+      FOIL: $6 - 8i + 15i - 20i^2 = 6 + 7i + 20 = 26 + 7i$.
+
+  - key: act-complex-numbers-03
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      Which complex number, multiplied by $5 - 2i$, gives a real number?
+    choices:
+      - body: '$5 - 2i$'
+      - body: '$-5 + 2i$'
+      - body: '$2 + 5i$'
+      - body: '$5 + 2i$'
+        correct: true
+      - body: '$2 - 5i$'
+    solution: |-
+      Multiply by the complex conjugate: $(5 - 2i)(5 + 2i) = 25 - 4i^2 = 29$, which is real.
+
+  - key: act-complex-numbers-04
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      If $x(3 + 2i) = 1$, what is $x$?
+    choices:
+      - body: '$\dfrac{3 + 2i}{13}$'
+      - body: '$\dfrac{3 - 2i}{13}$'
+        correct: true
+      - body: '$\dfrac{3 - 2i}{5}$'
+      - body: '$\dfrac{3 - 2i}{9}$'
+      - body: '$3 - 2i$'
+    solution: |-
+      $x = \frac{1}{3 + 2i}$. Multiply the top and bottom by the conjugate $3 - 2i$:
+
+      $x = \frac{3 - 2i}{(3 + 2i)(3 - 2i)} = \frac{3 - 2i}{9 + 4} = \frac{3 - 2i}{13}$.
+
+  - key: act-complex-numbers-05
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      What is $\dfrac{2 + i}{1 - i}$?
+    choices:
+      - body: '$\dfrac{1 - 3i}{2}$'
+      - body: '$\dfrac{3 + 3i}{2}$'
+      - body: '$\dfrac{1 + 3i}{2}$'
+        correct: true
+      - body: '$2 + i$'
+      - body: '$\dfrac{1 + i}{2}$'
+    solution: |-
+      Multiply the top and bottom by $1 + i$:
+
+      Top: $(2 + i)(1 + i) = 2 + 2i + i + i^2 = 1 + 3i$. Bottom: $(1 - i)(1 + i) = 1 + 1 = 2$.
+
+      Result: $\frac{1 + 3i}{2}$.
+
+  - key: act-complex-numbers-06
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is $\sqrt{-20} + \sqrt{-45}$?
+    choices:
+      - body: '$5\sqrt{5}$'
+      - body: '$i\sqrt{65}$'
+      - body: '$-5i\sqrt{5}$'
+      - body: '$13i$'
+      - body: '$5i\sqrt{5}$'
+        correct: true
+    solution: |-
+      $\sqrt{-20} = 2i\sqrt{5}$ and $\sqrt{-45} = 3i\sqrt{5}$. Add: $5i\sqrt{5}$.
+
+  - key: act-complex-numbers-07
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      Which quadratic equation has $2 + 5i$ as a solution?
+    choices:
+      - body: '$x^2 - 4x + 29 = 0$'
+        correct: true
+      - body: '$x^2 + 4x + 29 = 0$'
+      - body: '$x^2 - 4x + 21 = 0$'
+      - body: '$x^2 - 4x - 21 = 0$'
+      - body: '$x^2 - 10x + 29 = 0$'
+    solution: |-
+      The other solution is the conjugate $2 - 5i$. Sum of solutions: $4$. Product: $(2 + 5i)(2 - 5i) = 4 + 25 = 29$.
+
+      The equation is $x^2 - 4x + 29 = 0$.
+
+  - key: act-complex-numbers-08
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is $i^{43}$?
+    choices:
+      - body: '$i$'
+      - body: '$1$'
+      - body: '$-1$'
+      - body: '$-i$'
+        correct: true
+      - body: '$0$'
+    solution: |-
+      Powers of $i$ repeat every 4: $i, -1, -i, 1$. Since $43 = 4(10) + 3$, $i^{43} = i^3 = -i$.

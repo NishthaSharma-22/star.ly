@@ -1,0 +1,63 @@
+slug: data-and-statistics
+name: 'Data and statistics'
+position: 7
+problems:
+  - key: act-data-and-statistics-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      The mean age of 12 children is $m$ and the standard deviation is $s$. Five years later, what will the mean and standard deviation of their ages be?
+    choices:
+      - body: 'Mean $m + 5$; standard deviation $s + 5$'
+      - body: 'Mean $m + 5$; standard deviation $s$'
+        correct: true
+      - body: 'Mean $m$; standard deviation $s + 5$'
+      - body: 'Mean $m$; standard deviation $s$'
+      - body: 'Mean $5m$; standard deviation $5s$'
+    solution: |-
+      Adding 5 to every value shifts the mean by 5 but does not change how spread out the values are, so the standard deviation stays $s$.
+
+  - key: act-data-and-statistics-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      The highest temperature ever recorded in a certain town is $104°$F and the lowest is $17°$F below zero. What is the range of the recorded temperatures?
+    choices:
+      - body: '$87°$F'
+      - body: '$104°$F'
+      - body: '$121°$F'
+        correct: true
+      - body: '$17°$F'
+      - body: '$138°$F'
+    solution: |-
+      Range $=$ highest $-$ lowest $= 104 - (-17) = 121$.
+
+  - key: act-data-and-statistics-03
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A data set has 7 values. The largest value is greatly increased and the other values stay the same. What happens to the mean and the median?
+    choices:
+      - body: 'The mean and the median both increase.'
+      - body: 'The mean stays the same and the median increases.'
+      - body: 'The mean and the median both stay the same.'
+      - body: 'The mean decreases and the median stays the same.'
+      - body: 'The mean increases and the median stays the same.'
+        correct: true
+    solution: |-
+      The mean uses every value, so a much larger maximum raises the total and the mean. The median is the 4th value in order, which is not affected by changing the largest value.
+
+  - key: act-data-and-statistics-04
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      Test scores in a large class are approximately normally distributed with a mean of 70 and a standard deviation of 8. About what percent of scores are between 54 and 86?
+    choices:
+      - body: '$95\%$'
+        correct: true
+      - body: '$68\%$'
+      - body: '$99.7\%$'
+      - body: '$50\%$'
+      - body: '$34\%$'
+    solution: |-
+      54 is 2 standard deviations below the mean ($70 - 16$) and 86 is 2 standard deviations above ($70 + 16$). About 95% of data lies within 2 standard deviations of the mean.

@@ -1,0 +1,146 @@
+slug: radicals
+name: 'Radicals'
+position: 4
+problems:
+  - key: act-radicals-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is $\sqrt{180}$ in simplest form?
+    choices:
+      - body: '$5\sqrt{6}$'
+      - body: '$36\sqrt{5}$'
+      - body: '$6\sqrt{5}$'
+        correct: true
+      - body: '$3\sqrt{10}$'
+      - body: '$12\sqrt{15}$'
+    solution: |-
+      $\sqrt{180} = \sqrt{36 \cdot 5} = 6\sqrt{5}$
+
+  - key: act-radicals-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is $\sqrt[3]{54}$ in simplest form?
+    choices:
+      - body: '$2\sqrt[3]{3}$'
+      - body: '$3\sqrt[3]{6}$'
+      - body: '$18$'
+      - body: '$9\sqrt[3]{2}$'
+      - body: '$3\sqrt[3]{2}$'
+        correct: true
+    solution: |-
+      $\sqrt[3]{54} = \sqrt[3]{27 \cdot 2} = 3\sqrt[3]{2}$
+
+  - key: act-radicals-03
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is $\sqrt{18} + \sqrt{50} - \sqrt{8}$ in simplest form?
+    choices:
+      - body: '$6\sqrt{2}$'
+        correct: true
+      - body: '$\sqrt{60}$'
+      - body: '$4\sqrt{2}$'
+      - body: '$10\sqrt{2}$'
+      - body: '$6\sqrt{6}$'
+    solution: |-
+      Simplify each radical: $\sqrt{18} = 3\sqrt{2}$, $\sqrt{50} = 5\sqrt{2}$, $\sqrt{8} = 2\sqrt{2}$.
+
+      Then $3\sqrt{2} + 5\sqrt{2} - 2\sqrt{2} = 6\sqrt{2}$.
+
+  - key: act-radicals-04
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      What is the value of $\left(\dfrac{16}{81}\right)^{-3/4}$?
+    choices:
+      - body: '$\dfrac{8}{27}$'
+      - body: '$\dfrac{9}{4}$'
+      - body: '$\dfrac{3}{2}$'
+      - body: '$\dfrac{27}{8}$'
+        correct: true
+      - body: '$\dfrac{243}{32}$'
+    solution: |-
+      A negative exponent flips the fraction: $\left(\frac{81}{16}\right)^{3/4}$.
+
+      The 4th root of $\frac{81}{16}$ is $\frac{3}{2}$, and cubing gives $\frac{27}{8}$.
+
+  - key: act-radicals-05
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      What is the value of $\left(\dfrac{125}{64}\right)^{-2/3}$?
+    choices:
+      - body: '$\dfrac{25}{16}$'
+      - body: '$\dfrac{16}{25}$'
+        correct: true
+      - body: '$\dfrac{4}{5}$'
+      - body: '$\dfrac{5}{4}$'
+      - body: '$\dfrac{8}{5}$'
+    solution: |-
+      Flip the fraction: $\left(\frac{64}{125}\right)^{2/3}$.
+
+      The cube root of $\frac{64}{125}$ is $\frac{4}{5}$, and squaring gives $\frac{16}{25}$.
+
+  - key: act-radicals-06
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      If $\sqrt{x} - 2 = 6$, what is $x$?
+    choices:
+      - body: '$8$'
+      - body: '$4$'
+      - body: '$64$'
+        correct: true
+      - body: '$36$'
+      - body: '$16$'
+    solution: |-
+      Add 2: $\sqrt{x} = 8$. Square both sides: $x = 64$.
+
+  - key: act-radicals-07
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      Which inequality is equivalent to $\sqrt{x + 5} - 2 > 3$?
+    choices:
+      - body: '$x > 25$'
+      - body: '$x > 30$'
+      - body: '$x > 5$'
+      - body: '$x > 10$'
+      - body: '$x > 20$'
+        correct: true
+    solution: |-
+      Add 2: $\sqrt{x + 5} > 5$. Square both sides: $x + 5 > 25$, so $x > 20$.
+
+  - key: act-radicals-08
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      If $\sqrt[3]{x + 7} + 2 = 5$, what is $x$?
+    choices:
+      - body: '$20$'
+        correct: true
+      - body: '$3$'
+      - body: '$27$'
+      - body: '$34$'
+      - body: '$13$'
+    solution: |-
+      Subtract 2: $\sqrt[3]{x + 7} = 3$. Cube both sides: $x + 7 = 27$, so $x = 20$.
+
+  - key: act-radicals-09
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      Which expression is equivalent to $a^{1/3}b^{1/2}$ in radical form?
+    choices:
+      - body: '$\sqrt[5]{ab}$'
+      - body: '$\sqrt[6]{a^3b^2}$'
+      - body: '$\sqrt[3]{ab^2}$'
+      - body: '$\sqrt[6]{a^2b^3}$'
+        correct: true
+      - body: '$\sqrt[6]{ab}$'
+    solution: |-
+      Write both exponents over a common denominator of 6: $a^{2/6}b^{3/6} = (a^2b^3)^{1/6}$.
+
+      That is the 6th root of $a^2b^3$.

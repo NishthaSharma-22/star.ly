@@ -1,0 +1,33 @@
+slug: equation-of-a-line
+name: 'Equation of a line'
+position: 6
+problems:
+  - key: act-equation-of-a-line-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the equation of the line through $(4, 6)$ with a slope of $\dfrac{1}{2}$?
+    choices:
+      - body: '$y = \dfrac{1}{2}x + 6$'
+      - body: '$y = \dfrac{1}{2}x + 4$'
+        correct: true
+      - body: '$y = \dfrac{1}{2}x + 2$'
+      - body: '$y = 2x - 2$'
+      - body: '$y = \dfrac{1}{2}x - 4$'
+    solution: |-
+      Use $y = mx + b$: $6 = \frac{1}{2}(4) + b$, so $b = 4$.
+
+  - key: act-equation-of-a-line-02
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      What is the equation of the line through $(2, 3)$ and $(5, 11)$?
+    choices:
+      - body: '$y = \dfrac{8}{3}x + \dfrac{7}{3}$'
+      - body: '$y = \dfrac{3}{8}x + \dfrac{9}{4}$'
+      - body: '$y = \dfrac{8}{3}x - \dfrac{7}{3}$'
+        correct: true
+      - body: '$y = \dfrac{8}{3}x - 3$'
+      - body: '$y = 8x - 13$'
+    solution: |-
+      Slope $= \frac{11 - 3}{5 - 2} = \frac{8}{3}$. Then $3 = \frac{8}{3}(2) + b$, so $b = 3 - \frac{16}{3} = -\frac{7}{3}$.
