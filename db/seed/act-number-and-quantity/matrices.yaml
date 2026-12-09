@@ -1,0 +1,134 @@
+slug: matrices
+name: 'Matrices'
+position: 7
+problems:
+  - key: act-matrices-01
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      What is $\begin{pmatrix}3 & -2\\ 5 & 1\end{pmatrix} + \begin{pmatrix}4 & 6\\ -1 & 7\end{pmatrix}$?
+    choices:
+      - body: '$\begin{pmatrix}-1 & -8\\ 6 & -6\end{pmatrix}$'
+      - body: '$\begin{pmatrix}7 & 4\\ 4 & 8\end{pmatrix}$'
+        correct: true
+      - body: '$\begin{pmatrix}12 & -12\\ -5 & 7\end{pmatrix}$'
+      - body: '$\begin{pmatrix}7 & 4\\ 4 & 6\end{pmatrix}$'
+      - body: '$\begin{pmatrix}7 & 8\\ 4 & 4\end{pmatrix}$'
+    solution: |-
+      Add the matching entries: $3 + 4 = 7$, $-2 + 6 = 4$, $5 + (-1) = 4$, $1 + 7 = 8$.
+
+  - key: act-matrices-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      Which matrix equals $3\begin{pmatrix}2 & -1\\ 4 & 0\end{pmatrix} - 2\begin{pmatrix}1 & 5\\ -3 & 2\end{pmatrix}$?
+    choices:
+      - body: '$\begin{pmatrix}8 & 7\\ 6 & 4\end{pmatrix}$'
+      - body: '$\begin{pmatrix}4 & -13\\ 6 & -4\end{pmatrix}$'
+      - body: '$\begin{pmatrix}4 & -13\\ 18 & -4\end{pmatrix}$'
+        correct: true
+      - body: '$\begin{pmatrix}4 & 7\\ 18 & 4\end{pmatrix}$'
+      - body: '$\begin{pmatrix}-4 & 13\\ -18 & 4\end{pmatrix}$'
+    solution: |-
+      First multiply: $\begin{pmatrix}6 & -3\\ 12 & 0\end{pmatrix}$ and $\begin{pmatrix}2 & 10\\ -6 & 4\end{pmatrix}$.
+
+      Subtract the matching entries: $\begin{pmatrix}4 & -13\\ 18 & -4\end{pmatrix}$.
+
+  - key: act-matrices-03
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      If $A = \begin{pmatrix}2 & 3\end{pmatrix}$ and $B = \begin{pmatrix}4\\ 1\end{pmatrix}$, what is $AB$?
+    choices:
+      - body: '$\begin{pmatrix}8 & 12\\ 2 & 3\end{pmatrix}$'
+      - body: '$\begin{pmatrix}8 & 3\end{pmatrix}$'
+      - body: '$\begin{pmatrix}6\end{pmatrix}$'
+      - body: '$\begin{pmatrix}14\end{pmatrix}$'
+      - body: '$\begin{pmatrix}11\end{pmatrix}$'
+        correct: true
+    solution: |-
+      $A$ is $1 \times 2$ and $B$ is $2 \times 1$, so $AB$ is $1 \times 1$.
+
+      $AB = 2 \cdot 4 + 3 \cdot 1 = 11$.
+
+  - key: act-matrices-04
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      If $A = \begin{pmatrix}2 & 3\end{pmatrix}$ and $B = \begin{pmatrix}4\\ 1\end{pmatrix}$, what is $BA$?
+    choices:
+      - body: '$\begin{pmatrix}8 & 12\\ 2 & 3\end{pmatrix}$'
+        correct: true
+      - body: '$\begin{pmatrix}11\end{pmatrix}$'
+      - body: '$\begin{pmatrix}8 & 3\\ 12 & 3\end{pmatrix}$'
+      - body: '$\begin{pmatrix}8 & 2\\ 12 & 3\end{pmatrix}$'
+      - body: '$\begin{pmatrix}8 & 12\end{pmatrix}$'
+    solution: |-
+      $B$ is $2 \times 1$ and $A$ is $1 \times 2$, so $BA$ is $2 \times 2$. Each row of $B$ multiplies the row of $A$:
+
+      Row 1: $4 \cdot 2 = 8$ and $4 \cdot 3 = 12$. Row 2: $1 \cdot 2 = 2$ and $1 \cdot 3 = 3$.
+
+  - key: act-matrices-05
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      If $A = \begin{pmatrix}1 & 2 & 0\\ 3 & 1 & 4\end{pmatrix}$ and $B = \begin{pmatrix}2 & 1\\ 0 & 3\\ 5 & 2\end{pmatrix}$, what is $AB$?
+    choices:
+      - body: '$\begin{pmatrix}2 & 7\\ 26 & 12\end{pmatrix}$'
+      - body: '$\begin{pmatrix}2 & 26\\ 7 & 14\end{pmatrix}$'
+      - body: '$\begin{pmatrix}2 & 2 & 0\\ 0 & 3 & 0\\ 15 & 2 & 8\end{pmatrix}$'
+      - body: '$\begin{pmatrix}2 & 7\\ 26 & 14\end{pmatrix}$'
+        correct: true
+      - body: '$\begin{pmatrix}5 & 7\\ 26 & 14\end{pmatrix}$'
+    solution: |-
+      Row 1 of $A$ with column 1 of $B$: $1(2) + 2(0) + 0(5) = 2$. With column 2: $1(1) + 2(3) + 0(2) = 7$.
+
+      Row 2 of $A$ with column 1: $3(2) + 1(0) + 4(5) = 26$. With column 2: $3(1) + 1(3) + 4(2) = 14$.
+
+  - key: act-matrices-06
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      Matrix $A$ has 3 rows and 2 columns. Matrix $B$ has 2 rows and 4 columns. Which statement is true?
+    choices:
+      - body: '$BA$ is defined and has 4 rows and 3 columns.'
+      - body: '$AB$ is defined and has 3 rows and 4 columns.'
+        correct: true
+      - body: 'Both $AB$ and $BA$ are defined.'
+      - body: '$AB$ is defined and has 2 rows and 2 columns.'
+      - body: 'Neither $AB$ nor $BA$ is defined.'
+    solution: |-
+      The number of columns of the first matrix must equal the number of rows of the second.
+
+      $AB$: $A$ has 2 columns and $B$ has 2 rows, so it works, giving $3 \times 4$.
+      $BA$: $B$ has 4 columns but $A$ has 3 rows, so it is not defined.
+
+  - key: act-matrices-07
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the determinant of $\begin{pmatrix}4 & 3\\ 5 & 2\end{pmatrix}$?
+    choices:
+      - body: '$7$'
+      - body: '$23$'
+      - body: '$-7$'
+        correct: true
+      - body: '$-23$'
+      - body: '$26$'
+    solution: |-
+      For $\begin{pmatrix}a & b\\ c & d\end{pmatrix}$ the determinant is $ad - bc$: $4 \cdot 2 - 3 \cdot 5 = 8 - 15 = -7$.
+
+  - key: act-matrices-08
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      For what value of $x$ does the determinant of $\begin{pmatrix}3 & x\\ 2 & 5\end{pmatrix}$ equal 7?
+    choices:
+      - body: '$11$'
+      - body: '$1$'
+      - body: '$2$'
+      - body: '$-4$'
+      - body: '$4$'
+        correct: true
+    solution: |-
+      $3 \cdot 5 - 2x = 7$, so $15 - 2x = 7$, which gives $2x = 8$ and $x = 4$.

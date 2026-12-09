@@ -1,0 +1,114 @@
+slug: converting-units
+name: 'Converting units'
+position: 3
+problems:
+  - key: act-converting-units-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      How many seconds would it take to travel 40 miles at 60 miles per hour?
+    choices:
+      - body: '$40$'
+      - body: '$1440$'
+      - body: '$4000$'
+      - body: '$2400$'
+        correct: true
+      - body: '$144000$'
+    solution: |-
+      $\frac{40}{60} = \frac{2}{3}$ hour. Convert to seconds: $\frac{2}{3} \cdot 60 \cdot 60 = 2400$ seconds.
+
+  - key: act-converting-units-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      756 square feet is how many square yards?
+    choices:
+      - body: '$252$'
+      - body: '$84$'
+        correct: true
+      - body: '$6804$'
+      - body: '$28$'
+      - body: '$108$'
+    solution: |-
+      Each square yard is $3 \times 3 = 9$ square feet. $756 \div 9 = 84$ square yards.
+
+  - key: act-converting-units-03
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      A field is 150 feet by 240 feet. How many square yards is it?
+    choices:
+      - body: '$36000$'
+      - body: '$12000$'
+      - body: '$4000$'
+        correct: true
+      - body: '$1333$'
+      - body: '$400$'
+    solution: |-
+      In yards the field is $50$ by $80$, so the area is $50 \cdot 80 = 4000$ square yards. (Or $\frac{150 \cdot 240}{9} = 4000$.)
+
+  - key: act-converting-units-04
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      What is the minimum number of 4-inch by 8-inch tiles needed to cover a 10-foot by 12-foot floor?
+    choices:
+      - body: '$1080$'
+      - body: '$270$'
+      - body: '$4320$'
+      - body: '$17280$'
+      - body: '$540$'
+        correct: true
+    solution: |-
+      The floor is 120 inches by 144 inches, so its area is $120 \cdot 144 = 17{,}280$ square inches. Each tile is $4 \cdot 8 = 32$ square inches.
+
+      $17{,}280 \div 32 = 540$ tiles.
+
+  - key: act-converting-units-05
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      A board that is 9 feet 8 inches long is cut into two equal pieces. How long is each piece?
+    choices:
+      - body: '$4$ feet $10$ inches'
+        correct: true
+      - body: '$4$ feet $4$ inches'
+      - body: '$5$ feet $4$ inches'
+      - body: '$4$ feet $8$ inches'
+      - body: '$4$ feet $6$ inches'
+    solution: |-
+      $9$ feet $8$ inches $= 9 \cdot 12 + 8 = 116$ inches. Half is $58$ inches $= 4 \cdot 12 + 10$, which is 4 feet 10 inches.
+
+  - key: act-converting-units-06
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A 4.9 kilometer taxi ride took 14 minutes. What was the average speed in miles per hour? (1 mile = 1.6 kilometers)
+    choices:
+      - body: '$21$'
+      - body: '$33.6$'
+      - body: '$5.9$'
+      - body: 'About $13.1$'
+        correct: true
+      - body: '$0.8$'
+    solution: |-
+      14 minutes $= \frac{14}{60} = \frac{7}{30}$ hour. Speed: $\frac{4.9}{7/30} = 21$ kilometers per hour.
+
+      Convert to miles: $\frac{21}{1.6} \approx 13.1$ miles per hour.
+
+  - key: act-converting-units-07
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      An object traveled 250 feet in 3 seconds. What was its average speed in miles per hour? (1 mile = 5,280 feet)
+    choices:
+      - body: '$83.3$'
+      - body: 'About $56.8$'
+        correct: true
+      - body: '$41.7$'
+      - body: '$28.4$'
+      - body: '$118.3$'
+    solution: |-
+      Speed: $\frac{250}{3} \approx 83.3$ feet per second.
+
+      Convert: $83.3 \cdot 60 \cdot 60 \div 5280 \approx 56.8$ miles per hour.

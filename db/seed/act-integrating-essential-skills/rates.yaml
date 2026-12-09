@@ -1,0 +1,101 @@
+slug: rates
+name: 'Rates'
+position: 5
+problems:
+  - key: act-rates-01
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      Ravi drove 360 miles in 6 hours. If he had averaged 15 miles per hour faster, how many minutes would he have saved?
+    choices:
+      - body: '$48$'
+      - body: '$90$'
+      - body: '$60$'
+      - body: '$72$'
+        correct: true
+      - body: '$1.2$'
+    solution: |-
+      His speed was $\frac{360}{6} = 60$ mph. Going 15 mph faster is 75 mph, and the trip would take $\frac{360}{75} = 4.8$ hours.
+
+      Time saved: $6 - 4.8 = 1.2$ hours $= 72$ minutes.
+
+  - key: act-rates-02
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      Dana drove at 30 mph for 12 minutes and then at 50 mph for 18 minutes. What was her average speed for the 30 minutes?
+    choices:
+      - body: '$40$ mph'
+      - body: '$42$ mph'
+        correct: true
+      - body: '$36$ mph'
+      - body: '$44$ mph'
+      - body: '$48$ mph'
+    solution: |-
+      Distance: $30 \cdot \frac{12}{60} + 50 \cdot \frac{18}{60} = 6 + 15 = 21$ miles.
+
+      Time: 30 minutes $= 0.5$ hour. Average speed: $\frac{21}{0.5} = 42$ mph.
+
+  - key: act-rates-03
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      Maya cycles for 4 hours at 15 mph to reach a lake. On the return trip, she averages 10 mph for the first 2 hours. What must her average speed be for the rest of the return trip for the whole return trip to take 5 hours?
+    choices:
+      - body: '$12$ mph'
+      - body: '$15$ mph'
+      - body: '$\dfrac{40}{3}$ mph'
+        correct: true
+      - body: '$20$ mph'
+      - body: '$10$ mph'
+    solution: |-
+      The one-way distance is $4 \cdot 15 = 60$ miles. She rode $2 \cdot 10 = 20$ miles, so $40$ miles remain.
+
+      She has $5 - 2 = 3$ hours left, so she needs $\frac{40}{3}$ mph.
+
+  - key: act-rates-04
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      Vehicle X gets 25 miles per gallon and Vehicle Y gets 40 miles per gallon. How many more gallons does Vehicle X use than Vehicle Y on a 1000-mile trip?
+    choices:
+      - body: '$25$'
+      - body: '$40$'
+      - body: '$10$'
+      - body: '$65$'
+      - body: '$15$'
+        correct: true
+    solution: |-
+      X uses $\frac{1000}{25} = 40$ gallons and Y uses $\frac{1000}{40} = 25$ gallons. The difference is $15$ gallons.
+
+  - key: act-rates-05
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      Two runners ran the same 8-mile course. One finished in 56 minutes and the other in 64 minutes. About how much faster, in miles per hour, was the first runner's average speed?
+    choices:
+      - body: 'About $1.07$'
+        correct: true
+      - body: '$1.5$'
+      - body: '$0.5$'
+      - body: '$2.1$'
+      - body: '$8$'
+    solution: |-
+      First runner: $\frac{8}{56/60} = \frac{60}{7} \approx 8.57$ mph. Second runner: $\frac{8}{64/60} = 7.5$ mph.
+
+      Difference: $8.57 - 7.5 \approx 1.07$ mph.
+
+  - key: act-rates-06
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      A hiker walked 15 miles in 2.5 hours at a constant pace. On average, how many minutes did it take to walk one mile?
+    choices:
+      - body: '$6$'
+      - body: '$8$'
+      - body: '$12$'
+      - body: '$10$'
+        correct: true
+      - body: '$15$'
+    solution: |-
+      $2.5$ hours $= 150$ minutes. $\frac{150}{15} = 10$ minutes per mile.

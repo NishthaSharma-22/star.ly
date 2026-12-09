@@ -1,0 +1,18 @@
+slug: logic
+name: 'Logic'
+position: 10
+problems:
+  - key: act-logic-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      Which statement is logically equivalent to \"If a number is divisible by 6, then it is even\"?
+    choices:
+      - body: 'If a number is even, then it is divisible by 6.'
+      - body: 'If a number is not divisible by 6, then it is not even.'
+      - body: 'If a number is divisible by 6, then it is not even.'
+      - body: 'If a number is not even, then it is not divisible by 6.'
+        correct: true
+      - body: 'A number is even only if it is not divisible by 6.'
+    solution: |-
+      The contrapositive of \"if P, then Q\" is \"if not Q, then not P\", and it always has the same truth value as the original.

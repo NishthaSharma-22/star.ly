@@ -1,0 +1,95 @@
+slug: simplification
+name: 'Simplification'
+position: 3
+problems:
+  - key: act-simplification-01
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      What is $9 - 4(x - 2)$ in simplest form?
+    choices:
+      - body: '$1 - 4x$'
+      - body: '$17 - 4x$'
+        correct: true
+      - body: '$17 + 4x$'
+      - body: '$-4x - 17$'
+      - body: '$4x + 1$'
+    solution: |-
+      Distribute $-4$: $9 - 4x + 8 = 17 - 4x$.
+
+  - key: act-simplification-02
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      What is $(5a - 2b + 6c) - (3a + 4b - c)$?
+    choices:
+      - body: '$2a - 6b + 5c$'
+      - body: '$2a + 2b + 7c$'
+      - body: '$2a - 6b + 7c$'
+        correct: true
+      - body: '$8a + 2b + 5c$'
+      - body: '$2a - 2b + 7c$'
+    solution: |-
+      Subtract each term: $5a - 3a = 2a$, $-2b - 4b = -6b$, $6c - (-c) = 7c$.
+
+  - key: act-simplification-03
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      Which expression is equivalent to $5(x + 4) - 2(3x - 1)$?
+    choices:
+      - body: '$-x + 18$'
+      - body: '$-x + 20$'
+      - body: '$x + 22$'
+      - body: '$11x + 22$'
+      - body: '$-x + 22$'
+        correct: true
+    solution: |-
+      $5x + 20 - 6x + 2 = -x + 22$.
+
+  - key: act-simplification-04
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      Which expression is equivalent to $\dfrac{x^2 + 7x + 12}{x + 3}$, for $x \neq -3$?
+    choices:
+      - body: '$x + 4$'
+        correct: true
+      - body: '$x + 3$'
+      - body: '$x + 12$'
+      - body: '$7x + 4$'
+      - body: '$x^2 + 4$'
+    solution: |-
+      Factor the top: $x^2 + 7x + 12 = (x + 3)(x + 4)$. Cancel $x + 3$ to get $x + 4$.
+
+  - key: act-simplification-05
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the smallest positive integer greater than $\sqrt{200}$?
+    choices:
+      - body: '$14$'
+      - body: '$13$'
+      - body: '$16$'
+      - body: '$15$'
+        correct: true
+      - body: '$20$'
+    solution: |-
+      $\sqrt{200} \approx 14.14$, so the smallest integer greater than it is 15. Answering 14 is a trap, because 14 is less than $\sqrt{200}$.
+
+  - key: act-simplification-06
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      Which expression is equivalent to $\dfrac{x^2 - 16}{x^2 - x - 12}$, for values of $x$ where it is defined?
+    choices:
+      - body: '$\dfrac{x + 4}{x - 3}$'
+      - body: '$\dfrac{x + 4}{x + 3}$'
+        correct: true
+      - body: '$\dfrac{x - 4}{x + 3}$'
+      - body: '$\dfrac{x - 4}{x - 3}$'
+      - body: '$\dfrac{4}{3}$'
+    solution: |-
+      Factor: $x^2 - 16 = (x - 4)(x + 4)$ and $x^2 - x - 12 = (x - 4)(x + 3)$.
+
+      Cancel $x - 4$: $\frac{x + 4}{x + 3}$.

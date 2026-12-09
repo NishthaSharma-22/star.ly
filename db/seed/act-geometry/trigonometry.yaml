@@ -1,0 +1,146 @@
+slug: trigonometry
+name: 'Trigonometry'
+position: 10
+problems:
+  - key: act-trigonometry-01
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      In $\triangle ABC$, $\angle A = 40°$, $AB = 6$, and $AC = 8$. What is the area of the triangle?
+    choices:
+      - body: '$48\sin 40°$'
+      - body: '$24\sin 40°$'
+        correct: true
+      - body: '$12\sin 40°$'
+      - body: '$24\cos 40°$'
+      - body: '$24\tan 40°$'
+    solution: |-
+      Area $= \frac{1}{2}(AB)(AC)\sin A = \frac{1}{2}(6)(8)\sin 40° = 24\sin 40°$.
+
+      (Treating it as a right triangle would be a trap, since the angle is not $90°$.)
+
+  - key: act-trigonometry-02
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      What are the amplitude and period of $y = 3\cos(6x - \pi)$?
+    choices:
+      - body: 'Amplitude $3$; period $\dfrac{\pi}{6}$'
+      - body: 'Amplitude $6$; period $\dfrac{\pi}{3}$'
+      - body: 'Amplitude $3$; period $\dfrac{\pi}{3}$'
+        correct: true
+      - body: 'Amplitude $3$; period $12\pi$'
+      - body: 'Amplitude $6$; period $\dfrac{2\pi}{3}$'
+    solution: |-
+      The amplitude is the number in front of the cosine: 3. The period is $\frac{2\pi}{6} = \frac{\pi}{3}$.
+
+  - key: act-trigonometry-03
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      For an angle $\theta$ in a right triangle, $\sin\theta = \dfrac{3}{7}$. What is $\tan\theta$?
+    choices:
+      - body: '$\dfrac{3}{\sqrt{58}}$'
+      - body: '$\dfrac{7}{2\sqrt{10}}$'
+      - body: '$\dfrac{2\sqrt{10}}{3}$'
+      - body: '$\dfrac{3}{4}$'
+      - body: '$\dfrac{3}{2\sqrt{10}}$'
+        correct: true
+    solution: |-
+      The opposite side is 3 and the hypotenuse is 7. The adjacent side is $\sqrt{7^2 - 3^2} = \sqrt{40} = 2\sqrt{10}$.
+
+      $\tan\theta = \frac{\text{opposite}}{\text{adjacent}} = \frac{3}{2\sqrt{10}}$.
+
+  - key: act-trigonometry-04
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      If $\sin x = \dfrac{15}{17}$ and $\tan x = \dfrac{15}{8}$, what is $\cos x$?
+    choices:
+      - body: '$\dfrac{8}{17}$'
+        correct: true
+      - body: '$\dfrac{8}{15}$'
+      - body: '$\dfrac{17}{8}$'
+      - body: '$\dfrac{17}{15}$'
+      - body: '$\dfrac{2}{17}$'
+    solution: |-
+      $\tan x = \frac{\sin x}{\cos x}$, so $\cos x = \frac{\sin x}{\tan x} = \frac{15/17}{15/8} = \frac{8}{17}$.
+
+  - key: act-trigonometry-05
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      In $\triangle ABC$, angle $A$ is a right angle, $AB = 6$, and $AC = 8$. What is $\sin B$?
+    choices:
+      - body: '$\dfrac{3}{5}$'
+      - body: '$\dfrac{3}{4}$'
+      - body: '$\dfrac{4}{3}$'
+      - body: '$\dfrac{4}{5}$'
+        correct: true
+      - body: '$\dfrac{5}{4}$'
+    solution: |-
+      $BC = \sqrt{6^2 + 8^2} = 10$. $\sin B = \frac{\text{opposite}}{\text{hypotenuse}} = \frac{AC}{BC} = \frac{8}{10} = \frac{4}{5}$.
+
+  - key: act-trigonometry-06
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      In $\triangle ABC$, angle $C$ is a right angle, $\angle A = 32°$, and $AC = 15$. What is $BC$, to the nearest tenth?
+    choices:
+      - body: '$7.9$'
+      - body: '$9.4$'
+        correct: true
+      - body: '$12.7$'
+      - body: '$24.0$'
+      - body: '$28.3$'
+    solution: |-
+      $\tan A = \frac{BC}{AC}$, so $BC = 15\tan 32° \approx 15(0.625) \approx 9.4$.
+
+  - key: act-trigonometry-07
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      If $\cos x = w$, which expression is equal to $\cos 2x$?
+    choices:
+      - body: '$1 - 2w^2$'
+      - body: '$2w^2$'
+      - body: '$2w^2 - 1$'
+        correct: true
+      - body: '$w^2 - 1$'
+      - body: '$2w - 1$'
+    solution: |-
+      One form of the double-angle formula is $\cos 2x = 2\cos^2 x - 1$. Substituting $\cos x = w$: $2w^2 - 1$.
+
+  - key: act-trigonometry-08
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      In $\triangle ABC$, $\angle A = 50°$, $\angle B = 70°$, and $AB = 12$. What is $BC$, to the nearest tenth?
+    choices:
+      - body: '$13.0$'
+      - body: '$9.8$'
+      - body: '$13.6$'
+      - body: '$8.5$'
+      - body: '$10.6$'
+        correct: true
+    solution: |-
+      $\angle C = 180° - 50° - 70° = 60°$. Side $BC$ is opposite $\angle A$ and $AB$ is opposite $\angle C$.
+
+      Law of sines: $\frac{BC}{\sin 50°} = \frac{12}{\sin 60°}$, so $BC = \frac{12 \sin 50°}{\sin 60°} \approx 10.6$.
+
+  - key: act-trigonometry-09
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      What is the measure of the smallest angle in a triangle with side lengths 5, 6, and 7, to the nearest degree?
+    choices:
+      - body: '$44°$'
+        correct: true
+      - body: '$57°$'
+      - body: '$78°$'
+      - body: '$60°$'
+      - body: '$37°$'
+    solution: |-
+      The smallest angle is opposite the shortest side (5). Law of cosines: $5^2 = 6^2 + 7^2 - 2(6)(7)\cos C$.
+
+      $25 = 85 - 84\cos C$, so $\cos C = \frac{60}{84} = \frac{5}{7}$ and $C \approx 44°$.

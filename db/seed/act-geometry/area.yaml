@@ -1,0 +1,84 @@
+slug: area
+name: 'Area'
+position: 7
+problems:
+  - key: act-area-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the minimum number of 4-inch by 4-inch tiles needed to cover a floor that is 6 feet 8 inches by 9 feet 4 inches?
+    choices:
+      - body: '$140$'
+      - body: '$280$'
+      - body: '$1120$'
+      - body: '$2240$'
+      - body: '$560$'
+        correct: true
+    solution: |-
+      The floor is $80$ inches by $112$ inches. Along the 80-inch side: $80 \div 4 = 20$ tiles. Along the 112-inch side: $112 \div 4 = 28$ tiles.
+
+      $20 \cdot 28 = 560$ tiles.
+
+  - key: act-area-02
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A rectangular deck is 6 feet by 8 feet. The same amount, $x$ feet, is added to both the length and the width so that the new area is 99 square feet. What is $x$?
+    choices:
+      - body: '$3$'
+        correct: true
+      - body: '$2$'
+      - body: '$4$'
+      - body: '$5$'
+      - body: '$6$'
+    solution: |-
+      $(6 + x)(8 + x) = 99$, so $x^2 + 14x + 48 = 99$ and $x^2 + 14x - 51 = 0$.
+
+      Factor: $(x + 17)(x - 3) = 0$, so $x = 3$ (the length cannot be negative).
+
+  - key: act-area-03
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the area of a right triangle with sides of length 9, 40, and 41?
+    choices:
+      - body: '$360$'
+      - body: '$90$'
+      - body: '$184$'
+      - body: '$180$'
+        correct: true
+      - body: '$369$'
+    solution: |-
+      In a right triangle the two shorter sides are the legs: $\frac{9 \cdot 40}{2} = 180$.
+
+  - key: act-area-04
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      The diagonals of a rhombus have lengths 14 and 8. What is the area of the rhombus?
+    choices:
+      - body: '$112$'
+      - body: '$56$'
+        correct: true
+      - body: '$28$'
+      - body: '$22$'
+      - body: '$224$'
+    solution: |-
+      Area of a rhombus $= \frac{d_1 d_2}{2} = \frac{14 \cdot 8}{2} = 56$.
+
+  - key: act-area-05
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A rhombus has side length 8 and angles measuring $60°$ and $120°$. What is its area?
+    choices:
+      - body: '$64$'
+      - body: '$16\sqrt{3}$'
+      - body: '$32\sqrt{3}$'
+        correct: true
+      - body: '$64\sqrt{3}$'
+      - body: '$32$'
+    solution: |-
+      The rhombus splits into two equilateral triangles with side 8. Each has area $\frac{8^2\sqrt{3}}{4} = 16\sqrt{3}$.
+
+      Together: $32\sqrt{3}$.

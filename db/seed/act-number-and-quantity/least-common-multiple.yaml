@@ -1,0 +1,54 @@
+slug: least-common-multiple
+name: 'Least common multiple'
+position: 2
+problems:
+  - key: act-least-common-multiple-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the least common denominator of $\frac{5}{12}$, $\frac{7}{18}$, and $\frac{3}{20}$?
+    choices:
+      - body: '$60$'
+      - body: '$90$'
+      - body: '$180$'
+        correct: true
+      - body: '$360$'
+      - body: '$4320$'
+    solution: |-
+      Factor the denominators: $12 = 2 \cdot 2 \cdot 3$, $18 = 2 \cdot 3 \cdot 3$, $20 = 2 \cdot 2 \cdot 5$.
+
+      Take the most copies of each prime that appear in any one number: $2 \cdot 2 \cdot 3 \cdot 3 \cdot 5 = 180$.
+
+  - key: act-least-common-multiple-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      A lighthouse beam sweeps past a ship every 15 seconds, and a buoy light flashes every 20 seconds. They are seen together at one moment. How many seconds pass until they are next seen together?
+    choices:
+      - body: '$5$'
+      - body: '$30$'
+      - body: '$120$'
+      - body: '$300$'
+      - body: '$60$'
+        correct: true
+    solution: |-
+      This asks for the least common multiple of 15 and 20.
+
+      $15 = 3 \cdot 5$ and $20 = 2 \cdot 2 \cdot 5$, so the LCM is $2 \cdot 2 \cdot 3 \cdot 5 = 60$ seconds.
+
+  - key: act-least-common-multiple-03
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      What is the least common multiple of 40, 45, and 60?
+    choices:
+      - body: '$360$'
+        correct: true
+      - body: '$180$'
+      - body: '$120$'
+      - body: '$720$'
+      - body: '$900$'
+    solution: |-
+      $40 = 2^3 \cdot 5$, $45 = 3^2 \cdot 5$, $60 = 2^2 \cdot 3 \cdot 5$.
+
+      Take the highest power of each prime: $2^3 \cdot 3^2 \cdot 5 = 8 \cdot 9 \cdot 5 = 360$.

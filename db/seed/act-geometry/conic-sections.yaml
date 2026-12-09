@@ -1,0 +1,60 @@
+slug: conic-sections
+name: 'Conic sections'
+position: 12
+problems:
+  - key: act-conic-sections-01
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      What are the foci of the ellipse $\dfrac{(x + 2)^2}{36} + \dfrac{(y - 5)^2}{20} = 1$?
+    choices:
+      - body: '$(-2, 9)$ and $(-2, 1)$'
+      - body: '$(-8, 5)$ and $(4, 5)$'
+      - body: '$(-6, 5)$ and $(2, 5)$'
+        correct: true
+      - body: '$(-2, 5)$ and $(2, 5)$'
+      - body: '$(-6, -5)$ and $(2, -5)$'
+    solution: |-
+      The center is $(-2, 5)$. Since $36 > 20$, the major axis runs along $x$. $c^2 = 36 - 20 = 16$, so $c = 4$.
+
+      The foci are 4 units left and right of the center: $(-6, 5)$ and $(2, 5)$.
+
+  - key: act-conic-sections-02
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      ![Graph of a horizontal ellipse centered at (3, -1) with vertices at (-1, -1) and (7, -1)](/problems/act-ellipse-graph.png)
+
+      What is the equation of the ellipse shown above?
+    choices:
+      - body: '$\dfrac{(x + 3)^2}{16} + \dfrac{(y - 1)^2}{4} = 1$'
+      - body: '$\dfrac{(x - 3)^2}{4} + \dfrac{(y + 1)^2}{16} = 1$'
+      - body: '$\dfrac{(x - 3)^2}{4} - \dfrac{(y + 1)^2}{16} = 1$'
+      - body: '$\dfrac{(x - 3)^2}{16} + \dfrac{(y + 1)^2}{4} = 1$'
+        correct: true
+      - body: '$\dfrac{(x - 1)^2}{16} + \dfrac{(y + 3)^2}{4} = 1$'
+    solution: |-
+      The center is $(3, -1)$. The ellipse extends 4 units left and right (so $a^2 = 16$ under $x$) and 2 units up and down (so $b^2 = 4$ under $y$).
+
+      $\frac{(x - 3)^2}{16} + \frac{(y + 1)^2}{4} = 1$
+
+  - key: act-conic-sections-03
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      ![Graph of a hyperbola opening left and right, centered at (2, -1), with vertices at (-1, -1) and (5, -1) and dashed asymptotes](/problems/act-hyperbola-graph.png)
+
+      What is the equation of the hyperbola shown above? (The dashed lines are its asymptotes, with slopes of about $\pm\frac{2}{3}$.)
+    choices:
+      - body: '$\dfrac{(y + 1)^2}{4} - \dfrac{(x - 2)^2}{9} = 1$'
+      - body: '$\dfrac{(x - 2)^2}{9} - \dfrac{(y + 1)^2}{4} = 1$'
+        correct: true
+      - body: '$\dfrac{(x - 2)^2}{4} - \dfrac{(y + 1)^2}{9} = 1$'
+      - body: '$\dfrac{(x + 2)^2}{9} - \dfrac{(y - 1)^2}{4} = 1$'
+      - body: '$\dfrac{(x - 2)^2}{9} + \dfrac{(y + 1)^2}{4} = 1$'
+    solution: |-
+      The center is the midpoint of the vertices $(-1, -1)$ and $(5, -1)$, which is $(2, -1)$. The hyperbola opens left and right, so the $x$ term is positive. The vertices are 3 units from the center, so $a^2 = 9$.
+
+      The asymptote slopes are $\pm\frac{b}{a} = \pm\frac{2}{3}$, so $b = 2$ and $b^2 = 4$.
+
+      $\frac{(x - 2)^2}{9} - \frac{(y + 1)^2}{4} = 1$

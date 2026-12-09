@@ -1,0 +1,93 @@
+slug: permutations-and-combinations
+name: 'Permutations and combinations'
+position: 6
+problems:
+  - key: act-permutations-and-combinations-01
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A relay team has 8 runners. The fastest runner will run first and the slowest runner will run last. How many different running orders are possible?
+    choices:
+      - body: '$5040$'
+      - body: '$40320$'
+      - body: '$120$'
+      - body: '$720$'
+        correct: true
+      - body: '$48$'
+    solution: |-
+      Two positions are fixed, so the other 6 runners can be arranged in $6! = 720$ ways.
+
+  - key: act-permutations-and-combinations-02
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      In how many ways can 3 different letters, chosen from 6 different letters, be arranged in 3 places?
+    choices:
+      - body: '$20$'
+      - body: '$120$'
+        correct: true
+      - body: '$216$'
+      - body: '$720$'
+      - body: '$60$'
+    solution: |-
+      Order matters, so $_6P_3 = 6 \cdot 5 \cdot 4 = 120$.
+
+  - key: act-permutations-and-combinations-03
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      How many diagonals does a decagon (10 sides) have?
+    choices:
+      - body: '$45$'
+      - body: '$90$'
+      - body: '$35$'
+        correct: true
+      - body: '$70$'
+      - body: '$20$'
+    solution: |-
+      There are $_{10}C_2 = 45$ line segments connecting pairs of the 10 vertices. Subtract the 10 sides: $45 - 10 = 35$ diagonals.
+
+  - key: act-permutations-and-combinations-04
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      A student has 6 shirts, 4 pairs of pants, and 3 jackets. How many different outfits of one shirt, one pair of pants, and one jacket can be made?
+    choices:
+      - body: '$13$'
+      - body: '$24$'
+      - body: '$18$'
+      - body: '$12$'
+      - body: '$72$'
+        correct: true
+    solution: |-
+      Multiply the choices: $6 \cdot 4 \cdot 3 = 72$.
+
+  - key: act-permutations-and-combinations-05
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A committee of 3 people is chosen from a group of 9 people. How many different committees are possible?
+    choices:
+      - body: '$84$'
+        correct: true
+      - body: '$504$'
+      - body: '$27$'
+      - body: '$729$'
+      - body: '$252$'
+    solution: |-
+      Order does not matter, so use combinations: $_9C_3 = \frac{9 \cdot 8 \cdot 7}{3 \cdot 2 \cdot 1} = 84$.
+
+  - key: act-permutations-and-combinations-06
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A club of 9 people elects a president and a secretary, and no person can hold both offices. In how many ways can the offices be filled?
+    choices:
+      - body: '$36$'
+      - body: '$81$'
+      - body: '$18$'
+      - body: '$72$'
+        correct: true
+      - body: '$144$'
+    solution: |-
+      Order matters here (president and secretary are different jobs): $9 \cdot 8 = 72$.

@@ -11,11 +11,13 @@ export function UpNextCard({
   href: string;
 }) {
   return (
-    <div className="p-3 h-full w-full border border-black border-dashed">
+    <div className="p-3 h-full w-full border border-dashed border-black/40">
       <Link href={href}>
         <p className="text-sm">Up Next - {moduleName}</p>
-        <p className="text-xl">{topic}</p>
-        <ExternalLink />
+        <span className="flex items-center gap-1">
+          <p className="text-xl">{topic}</p>
+          <ExternalLink size={20} />
+        </span>
       </Link>
     </div>
   );

@@ -1,0 +1,50 @@
+slug: difference-in-time
+name: 'Time and distance differences'
+position: 4
+problems:
+  - key: act-difference-in-time-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      A flight scheduled to depart at 10:48 AM was 389 minutes late. At what time did it depart?
+    choices:
+      - body: '4:17 PM'
+      - body: '5:07 PM'
+      - body: '5:17 PM'
+        correct: true
+      - body: '6:17 PM'
+      - body: '5:27 PM'
+    solution: |-
+      389 minutes $= 6$ hours $29$ minutes. $10{:}48$ AM plus 6 hours is $4{:}48$ PM, and 29 more minutes is $5{:}17$ PM.
+
+  - key: act-difference-in-time-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      21 feet 4 inches is how much longer than 14 feet 9 inches?
+    choices:
+      - body: '$7$ feet $5$ inches'
+      - body: '$6$ feet $5$ inches'
+      - body: '$7$ feet $7$ inches'
+      - body: '$5$ feet $7$ inches'
+      - body: '$6$ feet $7$ inches'
+        correct: true
+    solution: |-
+      In inches: $21 \cdot 12 + 4 = 256$ and $14 \cdot 12 + 9 = 177$. The difference is $79$ inches $= 6$ feet $7$ inches.
+
+  - key: act-difference-in-time-03
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A train left Denver at 8:52 PM and arrived in Omaha at 4:15 AM the next day. How long was the trip?
+    choices:
+      - body: '$7$ hours $23$ minutes'
+        correct: true
+      - body: '$7$ hours $37$ minutes'
+      - body: '$8$ hours $23$ minutes'
+      - body: '$6$ hours $23$ minutes'
+      - body: '$7$ hours $13$ minutes'
+    solution: |-
+      From 8:52 PM to midnight is 3 hours 8 minutes. From midnight to 4:15 AM is 4 hours 15 minutes.
+
+      Total: $3{:}08 + 4{:}15 = 7$ hours $23$ minutes.

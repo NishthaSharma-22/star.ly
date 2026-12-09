@@ -1,0 +1,65 @@
+slug: variation
+name: 'Variation'
+position: 10
+problems:
+  - key: act-variation-01
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      The value of $y$ varies directly with $x$. When $x = 4$, $y = 12$. What is $y$ when $x = 7$?
+    choices:
+      - body: '$9$'
+      - body: '$28$'
+      - body: '$21$'
+        correct: true
+      - body: '$16$'
+      - body: '$14$'
+    solution: |-
+      $y = kx$, so $12 = 4k$ and $k = 3$. When $x = 7$, $y = 21$.
+
+  - key: act-variation-02
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      The value of $y$ varies directly with the square of $x$. When $x = 3$, $y = 18$. What is $y$ when $x = 5$?
+    choices:
+      - body: '$30$'
+      - body: '$90$'
+      - body: '$10$'
+      - body: '$25$'
+      - body: '$50$'
+        correct: true
+    solution: |-
+      $y = kx^2$, so $18 = 9k$ and $k = 2$. When $x = 5$, $y = 2(25) = 50$.
+
+  - key: act-variation-03
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      Which equation shows that $x$ varies directly with $p$, inversely with the square of $q$, and directly with the cube of $r$?
+    choices:
+      - body: '$x = \dfrac{kpr^3}{q^2}$'
+        correct: true
+      - body: '$x = \dfrac{kpq^2}{r^3}$'
+      - body: '$x = \dfrac{kp}{q^2r^3}$'
+      - body: '$x = \dfrac{kpr^2}{q^3}$'
+      - body: '$x = kpq^{-3}r^2$'
+    solution: |-
+      Direct variation puts a factor in the numerator and inverse variation puts it in the denominator: $p$ and $r^3$ on top, $q^2$ on the bottom.
+
+  - key: act-variation-04
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      The force between two objects varies inversely with the square of the distance between them. The force is 40 when the distance is 5 cm. At what distance is the force 10?
+    choices:
+      - body: '$2.5$ cm'
+      - body: '$20$ cm'
+      - body: '$7$ cm'
+      - body: '$10$ cm'
+        correct: true
+      - body: '$25$ cm'
+    solution: |-
+      $F = \frac{k}{d^2}$, so $40 = \frac{k}{25}$ and $k = 1000$.
+
+      For $F = 10$: $10 = \frac{1000}{d^2}$, so $d^2 = 100$ and $d = 10$ cm. (A quarter of the force needs twice the distance.)

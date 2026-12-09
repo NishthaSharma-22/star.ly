@@ -1,0 +1,48 @@
+slug: pythagorean-theorem
+name: 'Pythagorean theorem'
+position: 3
+problems:
+  - key: act-pythagorean-theorem-01
+    type: multiple_choice
+    difficulty: easy
+    prompt: |-
+      A rectangle is 15 feet long and 8 feet wide. What is the length of its diagonal?
+    choices:
+      - body: '$23$ feet'
+      - body: '$15$ feet'
+      - body: '$12$ feet'
+      - body: '$289$ feet'
+      - body: '$17$ feet'
+        correct: true
+    solution: |-
+      $d^2 = 15^2 + 8^2 = 225 + 64 = 289$, so $d = 17$ feet.
+
+  - key: act-pythagorean-theorem-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      A right triangle has a hypotenuse of 25 and one leg of 7. What is the length of the other leg?
+    choices:
+      - body: '$24$'
+        correct: true
+      - body: '$18$'
+      - body: '$32$'
+      - body: '$26$'
+      - body: '$576$'
+    solution: |-
+      $7^2 + b^2 = 25^2$, so $b^2 = 625 - 49 = 576$ and $b = 24$.
+
+  - key: act-pythagorean-theorem-03
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      A 13-foot ladder leans against a wall with its base 5 feet from the wall. How high up the wall does the ladder reach?
+    choices:
+      - body: '$8$ feet'
+      - body: '$18$ feet'
+      - body: '$10$ feet'
+      - body: '$12$ feet'
+        correct: true
+      - body: '$144$ feet'
+    solution: |-
+      $5^2 + h^2 = 13^2$, so $h^2 = 169 - 25 = 144$ and $h = 12$ feet.

@@ -1,0 +1,54 @@
+slug: portions-and-proportions
+name: 'Portions and proportions'
+position: 6
+problems:
+  - key: act-portions-and-proportions-01
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      The marbles in a jar are $\frac{1}{4}$ red, $\frac{1}{3}$ blue, $\frac{1}{6}$ yellow, and the other 15 are green. How many marbles are in the jar?
+    choices:
+      - body: '$45$'
+      - body: '$60$'
+        correct: true
+      - body: '$90$'
+      - body: '$180$'
+      - body: '$30$'
+    solution: |-
+      The fraction that is not green: $\frac{3}{12} + \frac{4}{12} + \frac{2}{12} = \frac{9}{12}$, so green is $\frac{3}{12} = \frac{1}{4}$.
+
+      If $\frac{1}{4}$ of the marbles is 15, the total is $15 \cdot 4 = 60$.
+
+  - key: act-portions-and-proportions-02
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      Ann did $\frac{2}{5}$ of a job and Ben did $\frac{1}{4}$ of it. Then Cara finished the job in 7 hours. If all three worked at the same rate, how many hours did the whole job take?
+    choices:
+      - body: '$28$'
+      - body: '$12$'
+      - body: '$20$'
+        correct: true
+      - body: '$10$'
+      - body: '$35$'
+    solution: |-
+      Cara's share: $1 - \frac{2}{5} - \frac{1}{4} = \frac{20}{20} - \frac{8}{20} - \frac{5}{20} = \frac{7}{20}$.
+
+      If $\frac{7}{20}$ of the job takes 7 hours, the whole job takes $7 \cdot \frac{20}{7} = 20$ hours.
+
+  - key: act-portions-and-proportions-03
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A container is $\frac{1}{4}$ full of water. After 18 cups of water are added, it is $\frac{7}{10}$ full. How many cups does the container hold when full?
+    choices:
+      - body: '$20$'
+      - body: '$36$'
+      - body: '$45$'
+      - body: '$60$'
+      - body: '$40$'
+        correct: true
+    solution: |-
+      The 18 cups made up $\frac{7}{10} - \frac{1}{4} = \frac{14}{20} - \frac{5}{20} = \frac{9}{20}$ of the container.
+
+      $\frac{9}{20}C = 18$, so $C = 18 \cdot \frac{20}{9} = 40$ cups.

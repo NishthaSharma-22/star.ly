@@ -1,0 +1,97 @@
+slug: sequences-and-series
+name: 'Sequences and series'
+position: 11
+problems:
+  - key: act-sequences-and-series-01
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What two numbers can fill the blanks to make an arithmetic sequence? $4$, ____, ____, $31$
+    choices:
+      - body: '$11$ and $18$'
+      - body: '$13$ and $22$'
+        correct: true
+      - body: '$12$ and $22$'
+      - body: '$13$ and $23$'
+      - body: '$10$ and $19$'
+    solution: |-
+      There are 3 steps from 4 to 31, so the common difference is $\frac{31 - 4}{3} = 9$. The terms are $4 + 9 = 13$ and $13 + 9 = 22$.
+
+  - key: act-sequences-and-series-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      The 9th term of an arithmetic sequence is 47 and the common difference is 4. What is the 1st term?
+    choices:
+      - body: '$11$'
+      - body: '$43$'
+      - body: '$15$'
+        correct: true
+      - body: '$19$'
+      - body: '$51$'
+    solution: |-
+      $a_1 = a_9 - 8d = 47 - 32 = 15$.
+
+  - key: act-sequences-and-series-03
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      The 3rd term of an arithmetic sequence is $\dfrac{3}{4}$ and the 7th term is $\dfrac{7}{4}$. What is the 12th term?
+    choices:
+      - body: '$\dfrac{5}{2}$'
+      - body: '$\dfrac{13}{4}$'
+      - body: '$\dfrac{9}{2}$'
+      - body: '$\dfrac{11}{4}$'
+      - body: '$3$'
+        correct: true
+    solution: |-
+      Common difference $= \frac{\frac{7}{4} - \frac{3}{4}}{7 - 3} = \frac{1}{4}$.
+
+      $a_{12} = a_7 + 5d = \frac{7}{4} + \frac{5}{4} = 3$.
+
+  - key: act-sequences-and-series-04
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      The first 5 terms of a geometric sequence are $3, -6, 12, -24, 48$. What is the 6th term?
+    choices:
+      - body: '$-96$'
+        correct: true
+      - body: '$96$'
+      - body: '$-72$'
+      - body: '$72$'
+      - body: '$-54$'
+    solution: |-
+      The common ratio is $-2$, so the 6th term is $48 \cdot (-2) = -96$.
+
+  - key: act-sequences-and-series-05
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the 8th term of the geometric sequence $2, 6, 18, \ldots$?
+    choices:
+      - body: '$1458$'
+      - body: '$13122$'
+      - body: '$2187$'
+      - body: '$4374$'
+        correct: true
+      - body: '$54$'
+    solution: |-
+      The ratio is 3. $a_8 = 2 \cdot 3^{7} = 2 \cdot 2187 = 4374$.
+
+  - key: act-sequences-and-series-06
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      The sum of an infinite geometric series is 90 and the common ratio is $\dfrac{1}{3}$. What is the 3rd term?
+    choices:
+      - body: '$\dfrac{10}{3}$'
+      - body: '$\dfrac{20}{3}$'
+        correct: true
+      - body: '$20$'
+      - body: '$6$'
+      - body: '$\dfrac{40}{3}$'
+    solution: |-
+      The sum is $\frac{a}{1 - r}$, so $90 = \frac{a}{2/3}$ and $a = 60$.
+
+      The 3rd term is $ar^2 = 60 \cdot \frac{1}{9} = \frac{20}{3}$.

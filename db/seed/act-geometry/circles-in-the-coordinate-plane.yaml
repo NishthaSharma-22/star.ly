@@ -1,0 +1,37 @@
+slug: circles-in-the-coordinate-plane
+name: 'Circles in the coordinate plane'
+position: 11
+problems:
+  - key: act-circles-in-the-coordinate-plane-01
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      What is the equation of a circle with center $(1, 4)$ that passes through the point $(-2, 2)$?
+    choices:
+      - body: '$(x + 1)^2 + (y + 4)^2 = 13$'
+      - body: '$(x - 1)^2 + (y - 4)^2 = \sqrt{13}$'
+      - body: '$(x - 1)^2 + (y - 4)^2 = 26$'
+      - body: '$(x - 1)^2 + (y - 4)^2 = 13$'
+        correct: true
+      - body: '$(x - 4)^2 + (y - 1)^2 = 13$'
+    solution: |-
+      The radius squared is the squared distance from the center to the point: $(-2 - 1)^2 + (2 - 4)^2 = 9 + 4 = 13$.
+
+      The equation is $(x - 1)^2 + (y - 4)^2 = 13$.
+
+  - key: act-circles-in-the-coordinate-plane-02
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A circle in the $(x, y)$ plane has the equation $x^2 + y^2 - 6x + 4y = 12$. What are its center and radius?
+    choices:
+      - body: 'Center $(-3, 2)$; radius $5$'
+      - body: 'Center $(3, -2)$; radius $5$'
+        correct: true
+      - body: 'Center $(3, -2)$; radius $25$'
+      - body: 'Center $(6, -4)$; radius $12$'
+      - body: 'Center $(-3, 2)$; radius $25$'
+    solution: |-
+      Complete the square: $(x^2 - 6x + 9) + (y^2 + 4y + 4) = 12 + 9 + 4 = 25$.
+
+      So $(x - 3)^2 + (y + 2)^2 = 25$: center $(3, -2)$, radius $5$.

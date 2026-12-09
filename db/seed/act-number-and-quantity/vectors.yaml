@@ -1,0 +1,35 @@
+slug: vectors
+name: 'Vectors'
+position: 8
+problems:
+  - key: act-vectors-01
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      A drone flies directly northwest at 40 miles per hour. Which vector (east component, north component), in miles per hour, is closest to its velocity?
+    choices:
+      - body: '$\langle -28,\ 28 \rangle$'
+        correct: true
+      - body: '$\langle 28,\ 28 \rangle$'
+      - body: '$\langle -40,\ 40 \rangle$'
+      - body: '$\langle -28,\ -28 \rangle$'
+      - body: '$\langle 40,\ -40 \rangle$'
+    solution: |-
+      Northwest is 45° between west and north, so the components have equal size $40\cos 45° = \frac{40}{\sqrt{2}} \approx 28.3$.
+
+      West is negative east, so the vector is about $\langle -28, 28 \rangle$.
+
+  - key: act-vectors-02
+    type: multiple_choice
+    difficulty: medium
+    prompt: |-
+      What is the magnitude of the vector $\langle 8, 15 \rangle$?
+    choices:
+      - body: '$23$'
+      - body: '$7$'
+      - body: '$120$'
+      - body: '$17$'
+        correct: true
+      - body: '$\sqrt{23}$'
+    solution: |-
+      Magnitude $= \sqrt{8^2 + 15^2} = \sqrt{64 + 225} = \sqrt{289} = 17$.

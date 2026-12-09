@@ -1,0 +1,144 @@
+slug: number-theory
+name: 'Number theory'
+position: 9
+problems:
+  - key: act-number-theory-01
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      What is the units digit of $3^{47}$?
+    choices:
+      - body: '$3$'
+      - body: '$7$'
+        correct: true
+      - body: '$9$'
+      - body: '$1$'
+      - body: '$5$'
+    solution: |-
+      The units digits of powers of 3 repeat every 4: $3, 9, 7, 1$. Since $47 = 4(11) + 3$, use the 3rd value, 7.
+
+  - key: act-number-theory-02
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      What is the units digit of $2^{58}$?
+    choices:
+      - body: '$2$'
+      - body: '$8$'
+      - body: '$4$'
+        correct: true
+      - body: '$6$'
+      - body: '$0$'
+    solution: |-
+      Powers of 2 end in $2, 4, 8, 6$ and repeat every 4. Since $58 = 4(14) + 2$, use the 2nd value, 4.
+
+  - key: act-number-theory-03
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      If $x$ is a positive integer, the sum of $5x$ and $11x$ is always divisible by which of the following?
+    choices:
+      - body: '$5$'
+      - body: '$11$'
+      - body: '$55$'
+      - body: '$17$'
+      - body: '$16$'
+        correct: true
+    solution: |-
+      $5x + 11x = 16x$, which is always divisible by 16.
+
+  - key: act-number-theory-04
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      What is the least positive integer that leaves a remainder of 3 when divided by 5 and a remainder of 4 when divided by 7?
+    choices:
+      - body: '$18$'
+        correct: true
+      - body: '$8$'
+      - body: '$11$'
+      - body: '$23$'
+      - body: '$28$'
+    solution: |-
+      Numbers with remainder 3 when divided by 5: 3, 8, 13, 18, 23, ...
+
+      Numbers with remainder 4 when divided by 7: 4, 11, 18, ...
+
+      The smallest number in both lists is 18.
+
+  - key: act-number-theory-05
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      What is the 450th digit to the right of the decimal point in the repeating decimal $0.\overline{2749}$ (that is, $0.2749\,2749\,2749\ldots$)?
+    choices:
+      - body: '$2$'
+      - body: '$4$'
+      - body: '$9$'
+      - body: '$7$'
+        correct: true
+      - body: '$1$'
+    solution: |-
+      The pattern 2749 repeats every 4 digits. $450 = 4(112) + 2$, so the 450th digit is the 2nd digit of the pattern: 7.
+
+  - key: act-number-theory-06
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      How many integers from 1 to 300 are divisible by 2, 3, and 7?
+    choices:
+      - body: '$6$'
+      - body: '$7$'
+        correct: true
+      - body: '$8$'
+      - body: '$12$'
+      - body: '$50$'
+    solution: |-
+      Divisible by 2, 3, and 7 means divisible by $2 \cdot 3 \cdot 7 = 42$: 42, 84, 126, 168, 210, 252, 294. That is 7 numbers.
+
+  - key: act-number-theory-07
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      What is the largest 3-digit number divisible by both 7 and 13?
+    choices:
+      - body: '$819$'
+      - body: '$1001$'
+      - body: '$910$'
+        correct: true
+      - body: '$903$'
+      - body: '$994$'
+    solution: |-
+      It must be a multiple of $7 \cdot 13 = 91$. $91 \cdot 11 = 1001$ has 4 digits, so the answer is $91 \cdot 10 = 910$.
+
+  - key: act-number-theory-08
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      How many prime numbers are there between 70 and 100?
+    choices:
+      - body: '$5$'
+      - body: '$7$'
+      - body: '$8$'
+      - body: '$10$'
+      - body: '$6$'
+        correct: true
+    solution: |-
+      The primes are 71, 73, 79, 83, 89, and 97, which is 6 primes.
+
+  - key: act-number-theory-09
+    type: multiple_choice
+    difficulty: hard
+    prompt: |-
+      What percent of the even numbers from 2 to 50, inclusive, have a units digit that is twice the tens digit?
+    choices:
+      - body: '$16\%$'
+        correct: true
+      - body: '$4\%$'
+      - body: '$12\%$'
+      - body: '$20\%$'
+      - body: '$8\%$'
+    solution: |-
+      The numbers with units digit twice the tens digit are 12, 24, 36, and 48, which is 4 numbers.
+
+      There are 25 even numbers from 2 to 50, so $\frac{4}{25} = 16\%$.
