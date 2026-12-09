@@ -33,16 +33,18 @@ async function TrackSection({
       aria-labelledby={`${track}-heading`}
       className="flex flex-col gap-4"
     >
-      <h2 id={`${track}-heading`} className="text-xl font-semibold mt-5">
-        {title}
-      </h2>
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+      <div className="grid grid-cols-2 gap-3 mt-5">
         <StatCard label="Problems Solved" value={solved} />
         <div className="col-span-2 sm:col-span-1">
           {dashboard.upNext ? <UpNextCard {...dashboard.upNext} /> : null}
         </div>
       </div>
-      <div className="grid gap-3 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-1">
+
+      <h2 id={`${track}-heading`} className="text-xl text-center mt-5">
+        {title}
+      </h2>
+
+      <div className="mt-3 grid gap-5 grid-cols-1">
         {dashboard.modules.map((module) => (
           <ModuleCard key={module.slug} module={module} />
         ))}
@@ -61,9 +63,8 @@ async function DashboardContent() {
   return (
     <>
       <h1 className="text-2xl font-semibold mt-5">
-        Hi, {user.name.toUpperCase()}
+        Hi, {user.name[0].toUpperCase() + user.name.slice(1).toLowerCase()}
       </h1>
-      <hr />
       {active.length > 0 ? (
         active.map((c) => (
           <TrackSection key={c.track} userId={user.id} {...c} />

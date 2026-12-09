@@ -23,7 +23,7 @@ async function PracticeContent({ params }: PageProps) {
 
   return (
     <div className="">
-      <div className="mt-3 mb-15">
+      <div className="mt-3 mb-5">
         <p className="text-sm">{skill.moduleName}</p>
         <h1 className="text-xl">{skill.skillName}</h1>
       </div>

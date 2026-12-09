@@ -33,7 +33,7 @@ async function ModuleContent({ params }: PageProps) {
       </div>
 
       {overview.skills.length > 0 ? (
-        <div className="flex flex-col gap-4">
+        <div className="flex flex-col gap-4 odd:bg-yellow-500">
           {overview.skills.map((skill) => (
             <SkillCard
               key={skill.slug}
