@@ -83,7 +83,7 @@ async function DashboardContent() {
 
 export default function DashboardPage() {
   return (
-    <main className="px-4 mx-auto w-full max-w-5xl">
+    <main className="px-4 mx-auto w-full max-w-2xl">
       <Suspense fallback={<Loading />}>
         <DashboardContent />
       </Suspense>

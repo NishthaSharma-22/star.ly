@@ -1,19 +1,27 @@
 import Link from "next/link";
 
-export default function PracticeChooser(){
-    return (
-      <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col justify-center gap-6">
-        <p className="text-center text-xl text-accent-foreground pb-5 tracking-wide">
-          Choose your track
-        </p>
-        <div className="grid sm:grid-cols-2 gap-5">
-          <div className="px-8 py-15 text-center border border-b-10 border-black rounded-xl text-2xl tracking-wide hover:translate-y-0.5 transition hover:cursor-pointer hover:border-b-4">
-            <Link href="/practice/sat">SAT Math</Link>
-          </div>
-          <div className="px-8 py-15 text-center border border-b-10 border-black rounded-xl text-2xl tracking-wide hover:translate-y-0.5 transition hover:cursor-pointer hover:border-b-4">
-            <Link href="/practice/act">ACT Math</Link>
-          </div>
-        </div>
-      </main>
-    );
+const TRACKS = [
+  { href: "/practice/sat", label: "SAT Math" },
+  { href: "/practice/act", label: "ACT Math" },
+];
+
+export default function PracticeChooser() {
+  return (
+    <div className="mx-auto flex w-full max-w-2xl flex-1 flex-col gap-4 px-4 py-6 sm:justify-center sm:gap-6">
+      <h1 className="pb-5 text-center text-xl tracking-wide text-accent-foreground">
+        Choose your track
+      </h1>
+      <div className="grid gap-5 sm:grid-cols-2">
+        {TRACKS.map((track) => (
+          <Link
+            key={track.href}
+            href={track.href}
+            className="block rounded-xl border border-black px-8 py-15 text-center text-2xl tracking-wide shadow-[0_10px_0_0_black] transition hover:translate-y-1.5 hover:shadow-[0_4px_0_0_black] sm:px-5 sm:py-6"
+          >
+            {track.label}
+          </Link>
+        ))}
+      </div>
+    </div>
+  );
 }

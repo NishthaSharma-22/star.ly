@@ -7,7 +7,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
       <Suspense fallback={<div className="h-16 bg-secondary" />}>
         <Navbar />
       </Suspense>
-      <main className="flex flex-1 flex-col sm:mx-auto">
+      <main className="flex flex-1 flex-col">
         {children}
       </main>
     </div>
