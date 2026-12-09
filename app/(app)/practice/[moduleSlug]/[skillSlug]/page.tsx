@@ -22,8 +22,8 @@ async function PracticeContent({ params }: PageProps) {
   const problem = await getNextProblem(skill.skillId, user.id);
 
   return (
-    <div className="">
-      <div className="mt-3 mb-5">
+    <div>
+      <div className="mt-3 mb-2">
         <p className="text-sm">{skill.moduleName}</p>
         <h1 className="text-xl">{skill.skillName}</h1>
       </div>
@@ -40,7 +40,7 @@ async function PracticeContent({ params }: PageProps) {
           >
             {DIFFICULTY_LABELS[problem.difficulty]}
           </span>
-          <div className="mt-5">
+          <div className="mt-4">
             <ProblemForm key={problem.id} problem={problem} />
           </div>
         </>
